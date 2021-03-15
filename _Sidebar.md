@@ -1,6 +1,6 @@
 ## Design
 
-🎇  [Concept beschrijving]()<br>
+🎇  [Concept beschrijving](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Concept-beschrijving)<br>
 📌  [Job stories]()<br>
 🖼   [Wireframes]()<br>
 🎨  [Design]()<br>
