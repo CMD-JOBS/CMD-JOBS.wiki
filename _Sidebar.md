@@ -1,7 +1,9 @@
 ## Design
-📌 ⠀[Job stories]()<br>
-🖼 ⠀[Wireframes]()<br>
-🎨 ⠀[Design]()<br>
+
+🎇 [Concept beschrijving]()
+📌 [Job stories]()<br>
+🖼  [Wireframes]()<br>
+🎨 [Design]()<br>
 
 ## Features
 🔑 ⠀[Login]()<br>
