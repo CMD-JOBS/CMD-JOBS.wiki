@@ -1,12 +1,24 @@
-## Concept
+📌 [Job stories]()
+🖼 [Wireframes]()
+🎨 [Design]()
 
-* [Concept beschrijving]()
-* [Ideeën]()
-* [Requirments]()
-* [Features]()
-* [Designing & Styling]()
-* [Wireframes & Prototype]()
+## Features
+🔑 [Login]()
+💜 [Liking]()
+💬 [Chatting]()
+❓ [After date questions]()
 
-## Code
+## Code standards
+👨‍💻 [Code standards]()
 
-[Code standards]()
+## Technology
+📂 [Database]()
+📄 [Templating]()
+📦 [NPM packages]()
+
+## Topics
+🗃 [Routing]()
+🔐 [Hashing]()
+🕳 [Sockets]()
+🗄 [Deployment]()
+🌍 [External API]()
