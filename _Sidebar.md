@@ -3,22 +3,22 @@
 🎨 ⠀[Design]()<br>
 
 ## Features
-🔑 [Login]()<br>
-💜 [Liking]()<br>
-💬 [Chatting]()<br>
-❓ [After date questions]()<br>
+🔑 ⠀[Login]()<br>
+💜 ⠀[Liking]()<br>
+💬 ⠀[Chatting]()<br>
+❓ ⠀[After date questions]()<br>
 
 ## Code standards
-👨‍💻 [Code standards]()<br>
+👨‍💻 ⠀[Code standards]()<br>
 
 ## Technology
-📂 [Database]()<br>
-📄 [Templating]()<br>
-📦 [NPM packages]()<br>
+📂 ⠀[Database]()<br>
+📄 ⠀[Templating]()<br>
+📦 ⠀[NPM packages]()<br>
 
 ## Topics
-🗃 [Routing]()<br>
-🔐 [Hashing]()<br>
-🕳 [Sockets]()<br>
-🗄 [Deployment]()<br>
-🌍 [External API]()<br>
+🗃 ⠀[Routing]()<br>
+🔐 ⠀[Hashing]()<br>
+🕳 ⠀[Sockets]()<br>
+🗄 ⠀[Deployment]()<br>
+🌍 ⠀[External API]()<br>
