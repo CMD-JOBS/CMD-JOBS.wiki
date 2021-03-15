@@ -1,24 +1,24 @@
-📌 [Job stories]() 
-🖼 [Wireframes]() 
-🎨 [Design]()
+📌 [Job stories]()<br>
+🖼 [Wireframes]()<br>
+🎨 [Design]()<br>
 
 ## Features
-🔑 [Login]()
-💜 [Liking]()
-💬 [Chatting]()
-❓ [After date questions]()
+🔑 [Login]()<br>
+💜 [Liking]()<br>
+💬 [Chatting]()<br>
+❓ [After date questions]()<br>
 
 ## Code standards
-👨‍💻 [Code standards]()
+👨‍💻 [Code standards]()<br>
 
 ## Technology
-📂 [Database]()
-📄 [Templating]()
-📦 [NPM packages]()
+📂 [Database]()<br>
+📄 [Templating]()<br>
+📦 [NPM packages]()<br>
 
 ## Topics
-🗃 [Routing]()
-🔐 [Hashing]()
-🕳 [Sockets]()
-🗄 [Deployment]()
-🌍 [External API]()
+🗃 [Routing]()<br>
+🔐 [Hashing]()<br>
+🕳 [Sockets]()<br>
+🗄 [Deployment]()<br>
+🌍 [External API]()<br>
