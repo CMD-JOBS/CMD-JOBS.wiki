@@ -1,6 +1,6 @@
 ## Design
 
-🎇 [Concept beschrijving]()
+🎇 [Concept beschrijving]()<br>
 📌 [Job stories]()<br>
 🖼  [Wireframes]()<br>
 🎨 [Design]()<br>
