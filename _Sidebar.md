@@ -2,7 +2,7 @@
 
 🎇  [Concept beschrijving](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Concept-beschrijving)<br>
 📌  [Job stories](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Job-stories)<br>
-📯  [Voorwaarden]()<br>
+📯  [Voorwaarden](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Voorwaarden)<br>
 🖼   [Wireframes]()<br>
 🎨  [Design]()<br>
 
