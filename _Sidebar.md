@@ -1,6 +1,5 @@
-📌 [Job stories]()
-
-🖼 [Wireframes]()<br>
+📌 [Job stories]() 
+🖼 [Wireframes]() 
 🎨 [Design]()
 
 ## Features
