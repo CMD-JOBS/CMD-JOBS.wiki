@@ -9,7 +9,7 @@
 ❓ ⠀[After date questions]()<br>
 
 ## Code standards
-👨‍💻 ⠀[Code standards]()<br>
+👨‍💻 ⠀[Code standards](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Code-standaarden)<br>
 
 ## Technology
 📂 ⠀[Database]()<br>
