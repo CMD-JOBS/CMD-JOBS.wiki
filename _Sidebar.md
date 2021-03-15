@@ -8,8 +8,8 @@
 💬 ⠀[Chatting]()<br>
 ❓ ⠀[After date questions]()<br>
 
-## Code standards
-👨‍💻 ⠀[Code standards](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Code-standaarden)<br>
+## Code standaarden
+👨‍💻 ⠀[Code standaarden](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Code-standaarden)<br>
 
 ## Technology
 📂 ⠀[Database]()<br>
