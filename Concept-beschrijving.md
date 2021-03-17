@@ -12,6 +12,6 @@ Er zijn wellicht veel apps of websites die verzorgen voor een connectie tussen e
 Aangezien onze doelgroep afgeduurde of afstuderende CMD studenten zijn willen we een soortgelijke huisstijl aanhouden.
 Logo / icon:
 
-![CMD JOBS LOGO](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/logo-cmdjobs-icon-01.png | width=100)
+![CMD JOBS LOGO](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/logo-cmdjobs-icon-01.png =250x250)
 
 
