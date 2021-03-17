@@ -16,10 +16,10 @@ Aangezien onze doelgroep afgeduurde of afstuderende CMD studenten zijn willen we
 
 ### Kleuren / fonts:
 
-We maken van de onderstaande kleuren:
+We maken van de onderstaande kleuren: <br>
 <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/colors.JPG"/>
 
-We maken gebruik van het font Open-Sans:
+We maken gebruik van het font Open-Sans: <br>
 <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/fonts.JPG"/>
 
 Open Sans Light voor grote koppen
