@@ -8,8 +8,10 @@ Wanneer een interessante werkgever of werkzoekende is gevonden kan er meer infor
 
 Er zijn wellicht veel apps of websites die verzorgen voor een connectie tussen een werkzoekende en werkegvers, maar op deze manier hebben wij het nergens anders gezien. Wij willen het proces wat speelser en gemakkelijker maken, en naar onze mening kan dat door cards (design principe) te gebruiken waarop je moet filteren om resultaten te krijgen.
 
-**Branding & Huisstijl**
+## Branding & Huisstijl
 Aangezien onze doelgroep afgeduurde of afstuderende CMD studenten zijn willen we een soortgelijke huisstijl aanhouden.
 Logo / icon:
+
+![CMD JOBS LOGO](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/logo-cmdjobs-icon-01.png)
 
 
