@@ -14,7 +14,7 @@ Vacature die bij ze passen kunnen bezichtigen
 * In contact kunnen komen met de opdrachtgever (d.m.v. de website, LinkedIn profiel, vacature op de website van het bedrijf).
 * Meer informatie kunnen bezichtigen over het project of de baan.
 
-
+***
 
 ### Werkgevers moeten:
 Gegevens, voorkeuren en interesses kunnen aangeven in de app.
@@ -31,6 +31,7 @@ Werkzoekende die bij het bedrijf past kunnen bezichtigen.
 * Meer informatie kunnen bezichtigen over de werkzoekende.
 
 
+***
 
 ### Werkzoekende kunnen filteren op:
 
