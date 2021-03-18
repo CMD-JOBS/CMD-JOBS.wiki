@@ -9,8 +9,8 @@
 ## Features
 🔑 ⠀[Login]()<br>
 💜 ⠀[Liking]()<br>
-💬 ⠀[Chatting]()<br>
-❓ ⠀[After date questions]()<br>
+<br>
+<br>
 
 ## Code standaarden
 👨‍💻 ⠀[Code standaarden](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Code-standaarden)<br>
