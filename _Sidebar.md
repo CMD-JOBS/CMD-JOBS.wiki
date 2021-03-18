@@ -3,26 +3,26 @@
 🎇  [Concept beschrijving](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Concept-beschrijving)<br>
 📌  [Job stories](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Job-stories)<br>
 📯  [Voorwaarden](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Voorwaarden)<br>
-🖼   [Wireframes]()<br>
+🖼  [Wireframes]()<br>
 🎨  [Design](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Design)<br>
 
 ## Features
-🔑 ⠀[Login]()<br>
-💜 ⠀[Liking]()<br>
-<br>
-<br>
+🔑 [Log in]()<br>
+🧑‍🦱  [Profiel aanmaken]()<br>
+💜 [Opslaan]()<br>
 
 ## Code standaarden
-👨‍💻 ⠀[Code standaarden](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Code-standaarden)<br>
+👨‍💻 [Code standaarden](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Code-standaarden)<br>
 
-## Technology
-📂 ⠀[Database]()<br>
-📄 ⠀[Templating]()<br>
-📦 ⠀[NPM packages]()<br>
+## Technologie
+📂 [Database]()<br>
+📄 [Templating]()<br>
+📦 [NPM packages]()<br>
 
 ## Topics
-🗃 ⠀[Routing]()<br>
-🔐 ⠀[Hashing]()<br>
-🕳 ⠀[Sockets]()<br>
-🗄 ⠀[Deployment]()<br>
-🌍 ⠀[External API]()<br>
+🗃 [Node.js Routing]()<br>
+🔐 [Hashing]()<br>
+🕳 [Error handeling]()<br>
+🗄 [CMS extensies]()<br>
+📝 [Sass onderzoek]()<br>
+🌍 [Externe API]()<br>
