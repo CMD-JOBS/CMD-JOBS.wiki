@@ -16,7 +16,7 @@ Vacature die bij ze passen kunnen bezichtigen
 
 ***
 
-### Werkgevers moeten:
+### Werkgevers moeten: (we gaan deze niet uitwerken)
 Gegevens, voorkeuren en interesses kunnen aangeven in de app.
 * Contact gegevens invoeren
 * Bedrijfsinformatie invoeren
