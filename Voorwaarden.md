@@ -7,7 +7,7 @@ Gegevens, voorkeuren en interesses kunnen aangeven in de app
 * Leeftijd invoeren
 * (Foto uploaden)
 * Voorkeur voor werkomgeving
-* Voorkeur naar afstand
+* Voorkeur voor afstand
 
 Vacature die bij ze passen kunnen bezichtigen
 * Kunnen filteren op vacature
