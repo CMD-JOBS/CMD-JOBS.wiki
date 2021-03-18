@@ -6,12 +6,13 @@ Gegevens, voorkeuren en interesses kunnen aangeven in de app
 * Kwaliteiten en competenties invoeren
 * Leeftijd invoeren
 * (Foto uploaden)
+* Voorkeur voor werkomgeving
+* Voorkeur naar afstand
 
 Vacature die bij ze passen kunnen bezichtigen
-* Kunnen filteren op projecten/banen.
-* In contact kunnen komen met de opdrachtgever.
+* Kunnen filteren op vacature
+* In contact kunnen komen met de opdrachtgever (d.m.v. de website).
 * Meer informatie kunnen bezichtigen over het project of de baan.
-* Bedrijfsgegevens kunnen bekijken.
 
 
 
