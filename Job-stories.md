@@ -1,3 +1,5 @@
+1. Wanneer ik afstudeer als CMD'er wil ik makkelijk kunnen zoeken banen die voldoen aan mijn opleiding specificaties zodat ik werk vind dat bij mij past.
+
 1. Wanneer ik inlog in de app, wil ik mijn voorkeur en interesses aan- opgeven, zodat ik projecten en werk te zien krijg die aansluiten bij mijn wensen + het aanmaken van een profiel.
 
 1. Wanneer ik de app gebruik, wil ik duidelijk zien wat het project of de baan precies inhoudt, zodat ik weet of het echt iets voor mij.
