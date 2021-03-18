@@ -4,7 +4,7 @@
 📌  [Job stories](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Job-stories)<br>
 📯  [Voorwaarden](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Voorwaarden)<br>
 🖼   [Wireframes]()<br>
-🎨  [Design]()<br>
+🎨  [Design](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Design)<br>
 
 ## Features
 🔑 ⠀[Login]()<br>
