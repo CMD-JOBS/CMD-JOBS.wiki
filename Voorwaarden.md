@@ -35,10 +35,10 @@ Werkzoekende die bij het bedrijf past kunnen bezichtigen.
 
 ### Werkzoekende kunnen filteren op:
 
-- Afstand
-- Werkomgeving
 - Bedrijfsgrootte
 - Functie
 - Dienstverband
-- Kwaliteiten/competenties
 - Opleidingsniveau
+- Afstand (optie)
+- Werkomgeving (optie)
+- Kwaliteiten/competenties (optie)
