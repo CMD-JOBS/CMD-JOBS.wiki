@@ -29,3 +29,15 @@ Werkzoekende die bij het bedrijf past kunnen bezichtigen.
 * Kunnen filteren op werkzoekende.
 * In contact kunnen komen met de werkzoekende.
 * Meer informatie kunnen bezichtigen over de werkzoekende.
+
+
+
+### Werkzoekende kunnen filteren op:
+
+- Afstand
+- Werkomgeving
+- Bedrijfsgrootte
+- Functie
+- Dienstverband
+- Kwaliteiten/competenties
+- Opleidingsniveau
