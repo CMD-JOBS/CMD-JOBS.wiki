@@ -11,7 +11,7 @@ Gegevens, voorkeuren en interesses kunnen aangeven in de app
 
 Vacature die bij ze passen kunnen bezichtigen
 * Kunnen filteren op vacature
-* In contact kunnen komen met de opdrachtgever (d.m.v. de website).
+* In contact kunnen komen met de opdrachtgever (d.m.v. de website, LinkedIn profiel, vacature op de website van het bedrijf).
 * Meer informatie kunnen bezichtigen over het project of de baan.
 
 
