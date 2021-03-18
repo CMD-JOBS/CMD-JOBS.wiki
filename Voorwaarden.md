@@ -1,14 +1,13 @@
 ### Werkzoekende moeten:
 
 Gegevens, voorkeuren en interesses kunnen aangeven in de app
-* NAW gegevens invoeren
 * Voorkeur dienstverband aangeven
 * Opleidingsniveau opgeven
 * Kwaliteiten en competenties invoeren
 * Leeftijd invoeren
 * (Foto uploaden)
 
-Projecten/banen die bij ze passen kunnen bezichtigen
+Vacature die bij ze passen kunnen bezichtigen
 * Kunnen filteren op projecten/banen.
 * In contact kunnen komen met de opdrachtgever.
 * Meer informatie kunnen bezichtigen over het project of de baan.
