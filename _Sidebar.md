@@ -23,6 +23,6 @@
 🗃 [Node.js Routing]()<br>
 🔐 [Hashing]()<br>
 🕳 [Error handeling]()<br>
-🗄 [CMS extensies]()<br>
+🗄 [Headless CMS (Strapi)]()<br>
 📝 [Sass onderzoek]()<br>
 🌍 [Externe API]()<br>
