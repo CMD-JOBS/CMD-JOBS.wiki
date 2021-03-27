@@ -8,6 +8,8 @@ Wanneer de gebruiker de app voor de eerste keer opent, krijgt de gebruiker een i
 
 ## Errors
 
+Omdat de velden required zijn, geeft de browser zelf errors, maar wij hebben ook gewerkt aan errorhandeling en hierbij aangepaste errors gemaakt.
+
 ### Email bestaat nog niet
 
 Wanneer de gebruiker een email probeert in te vullen die niet bekend bij ons is, krijgt de gebruiker een error.
