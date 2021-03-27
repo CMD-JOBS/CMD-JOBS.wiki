@@ -7,7 +7,8 @@
 🎨  [Design](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Design)<br>
 
 ## Features
-🔑 [Log in]()<br>
+🔑 [Inloggen]()<br>
+📂 [Registreren]()<br>
 🧑‍🤝‍🧑 [Profiel aanmaken]()<br>
 💜 [Opslaan]()<br>
 🔧 [Filteren]()<br>
