@@ -8,7 +8,7 @@
 
 ## Features
 🔑 [Log in]()<br>
-🧑‍🦱  [Profiel aanmaken]()<br>
+🧑‍🤝‍🧑 [Profiel aanmaken]()<br>
 💜 [Opslaan]()<br>
 
 ## Code standaarden
