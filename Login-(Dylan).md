@@ -7,3 +7,12 @@ Jobstory
 Wanneer de gebruiker de app voor de eerste keer opent, krijgt de gebruiker een inlogscherm te zien. De gebruiker kan inloggen door zijn/haar email en wachtwoord in te voeren. Wanneer de gebruiker geen account heeft kan de gebruiker een account aanmaken dit kan door op `registreer hier` te klikken onder de inlog knop.
 
 ## Errors
+
+### Email bestaat nog niet
+
+Wanneer de gebruiker een email probeert in te vullen die niet bekend bij ons is, krijgt de gebruiker een error.
+
+
+
+Wanneer de gebruiker een verkeerd wachtwoord invoert, krijgt de gebruiker een error.
+
