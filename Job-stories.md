@@ -1,6 +1,6 @@
 1. Wanneer ik afstudeer als CMD'er, wil ik makkelijk kunnen zoeken op profileringen binnen de CMD branche, zodat ik werk vind dat bij mij past. 
 
-1. Wanneer ik de app gebruik, wil ik kunnen inloggen, zodat mijn gegevens wordt opgeslagen.
+1. Wanneer ik de app gebruik, wil ik kunnen inloggen, zodat mijn gegevens worden opgeslagen.
 
 1. Wanneer ik de app gebruik, wil ik duidelijk zien wat de vacatures  precies inhoudt, zodat ik weet of het echt iets voor mij.
 
