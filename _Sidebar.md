@@ -10,6 +10,7 @@
 🔑 [Log in]()<br>
 🧑‍🤝‍🧑 [Profiel aanmaken]()<br>
 💜 [Opslaan]()<br>
+🔧 [Filteren]()<br>
 
 ## Code standaarden
 👨‍💻 [Code standaarden](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Code-standaarden)<br>
