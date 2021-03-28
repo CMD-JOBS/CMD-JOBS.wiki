@@ -18,3 +18,6 @@ Wanneer de gebruiker een email probeert in te vullen die niet bekend bij ons is,
 
 Wanneer de gebruiker een verkeerd wachtwoord invoert, krijgt de gebruiker een error.
 
+
+> Bijhorende topics: Hashing, errorhandeling
+
