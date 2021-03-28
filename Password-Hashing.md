@@ -7,6 +7,6 @@ Dat is waar hashen van pas komt! Bij het aanmaken van een account wordt het wach
 Wij van CMD-Jobs vinden gebruikersveiligheid erg hoog staan. Daarom hebben wij ons verdiept in het hashen van onze wachtwoorden. Hiervoor gebruiken wij de package bcrypt. Met deze package kunnen wij hashes aanmaken en opslaan.
 
 _installeren van bcrypt:_
-'''
+'''js
 npm install bcryptjs
 '''
