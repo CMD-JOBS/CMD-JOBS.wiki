@@ -22,7 +22,7 @@
 📦 [NPM packages]()<br>
 
 ## Topics
-🪖 [Helmet](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Helmet)<br>
+⛑️ [Helmet](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Helmet)<br>
 🔐 [Hashing]()<br>
 🕳 [Error handeling]()<br>
 🚀 [Headless CMS (Strapi)](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Headless-CMS-(Strapi.io))<br>
