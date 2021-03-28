@@ -31,44 +31,46 @@ https://developer.mozilla.org/en-US/docs/Web/Security/Certificate_Transparency
 Deze setting zorgt ervoor dat de informatie van een request is afgeschermd. Zoals de gegevens van een vorige pagina. Of van een afbeelding die wordt opgehaald van een ander adres. 
 https://developer.mozilla.org/en-US/docs/Web/Security/Referer_header:_privacy_and_security_concerns
 
-4. ### Strict-Transport-Security
+### 4. Strict-Transport-Security
 Deze setting vertelt de browser de voorkeur voor een https verbinding, aangezien deze veiliger is.
 
-5. ### noSniff
+### 5. noSniff
 Deze setting past de X-Content-Type-Options aan zodat de browser niet gaat gokken welke resource er opgehaald moet worden bij onduidelijke notatie.
 https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types#mime_sniffing
 
-6. ### Origin-Agent-Cluster
+### 6. Origin-Agent-Cluster
 Deze setting zorgt ervoor dat de app zijn origins afschermt.
 https://www.npmjs.com/package/helmet
 
-7. ### X-DNS-Prefetch-Control
+### 7. ### X-DNS-Prefetch-Control
 Deze setting helpt bij hey controleren van DNS prefetching. Dit houdt in dat er meer privacy is voor de gebruiker, maar dit kost meer tijd om te laden.
 https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-DNS-Prefetch-Control
 
-8. ### ieNoOpen
+### 8. ### ieNoOpen
 Deze setting stelt de X-Download-Options in zodat Internet Explorer 8 geen onveilige downloads kan doen.
 https://docs.microsoft.com/en-us/archive/blogs/ie/ie8-security-part-v-comprehensive-protection
 
-9. ### Frameguard
+### 9. ### Frameguard
 Deze setting is ervoor om ‘Clickjacking’ tegen te gaan. Dit gebruiken attackers om te laten lijken of je ergens klikt, maar eigenlijk op iets anders klikt.
 https://en.wikipedia.org/wiki/Clickjacking
 
-10. ### permittedCrossDomainPolicies
+### 10. ### permittedCrossDomainPolicies
 Deze setting schermt je domein policy af voor het laden van bepaalde content
 https://owasp.org/www-project-secure-headers/
 
-11. ### hidePoweredBy
+### 11. ### hidePoweredBy
 Deze setting verbergt welk framework is gebruikt voor de webApp. Zoals in dit geval Express. Hackers gebruiken deze info om gerichter naar zwakke plekken te zoeken
 https://helmetjs.github.io/
 
-12. ### xssFilter
+### 12. ### xssFilter
 Deze setting weert script injecties op oude browsers.
 https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-XSS-Protection
+
 
 ### Toepassing CMD-JOBS
 Voor CMD-JOBS heb ik de setting Content-Security-Policy aan moeten passen om op je profiel een foto te mogen updaten.
 Om dit wel veilig te houden heb ik ingesteld dat je alleen een foto-bestand kunt uploaden in het input veld
+
 
 ### Bronnen:
 https://www.npmjs.com/package/helmet
