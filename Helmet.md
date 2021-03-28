@@ -8,17 +8,22 @@ Helmet is een package die je kunt installeren voor je Express creaties om versch
 Helmet is vrij gemakkelijk te installeren. Je kunt er namelijk voor kiezen om alle settings aan Helmet over te laten. Zo heb je maar 2 regels code nodig om Helmet te gebruiken:
 
 Haal Helmet op in je Express app
-```
+```js
 const helmet = require("helmet");
 ```
 
 Laat Helmet zijn werk doen in je app met:
-```
+```js
 app.use(helmet());
 ```
 
 Omdat ik mij natuurlijk goed verdiep in dit topic heb ik alle 12 verschillende settings onderzocht waar Helmet uit bestaat:
 
 1. Content-Security-Policy
-> Deze setting maakt het moeilijker om data injecties aanvallen te kunnen doen in je app. Met deze injecties zou de aanvaller door middel van scripts verschillende dingen kunnen omzeilen in je app.
-> https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
+Deze setting maakt het moeilijker om data injecties aanvallen te kunnen doen in je app. Met deze injecties zou de aanvaller door middel van scripts verschillende dingen kunnen omzeilen in je app.
+https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
+
+2. Expect-CT
+Deze setting helpt bij het checken van web certificaten zoals SSL. Deze certificaten worden dus grondiger gecontroleerd.
+https://developer.mozilla.org/en-US/docs/Web/Security/Certificate_Transparency
+
