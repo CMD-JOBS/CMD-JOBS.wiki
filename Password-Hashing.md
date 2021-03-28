@@ -17,7 +17,7 @@ bcrypt.hash(newUser.password,10, (err, hash)=>{
         newUser.password = hash;
 ```
 
-_If two users have the same password, they'll have the same password hashes._
+_If two users have the same password, they'll have the same password hashes._*
 
 Dat is een probleem, want dit maakt het voor hackers toch weer makkelijk om achter onze wachtwoorden te komen. 
 
@@ -32,3 +32,5 @@ bcrypt.genSalt(10, (err, salt) => {
 ```
 
 Wij raden iedereen aan om het hashen van wachtwoorden toe te passen in komende projecten. Dit zorgt ervoor dat het werken met je applicatie een stuk veiliger is voor jullie gebruiker. 
+
+*[Bron_Hash/Salt](https://crackstation.net/hashing-security.htm#salt)
