@@ -27,4 +27,3 @@
 🕳 [Error handeling]()<br>
 🚀 [Headless CMS (Strapi)](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Headless-CMS-(Strapi.io))<br>
 📝 [Sass onderzoek]()<br>
-🌍 [Externe API]()<br>
