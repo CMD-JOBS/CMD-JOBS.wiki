@@ -10,3 +10,25 @@ _installeren van bcrypt:_
 ```js
 npm install bcryptjs
 ```
+
+Door bcrypt boven te require in ons js-bestand kunnen wij dit nu gebruiken. Met de onderstaande code maken wij een functie die ervoor zorgt dat het wachtwoord van de gebruiker nu omgezet wordt naar een hash-code.
+```
+bcrypt.hash(newUser.password,10, (err, hash)=>{
+        newUser.password = hash;
+```
+
+_If two users have the same password, they'll have the same password hashes._
+
+Dat is een probleem, want dit maakt het voor hackers toch weer makkelijk om achter onze wachtwoorden te komen. 
+
+Met verder onderzoek kwamen wij op Salt. Door Salt aan te roepen in onze functie komt er bij ieder wachtwoord een unieke hash-code. Dit lost voor ons het eerdere probleem op! De uiteindelijke code die wij hebben gebruikt voor het hashen van onze wachtwoorden ziet er als volgt uit.
+
+```
+bcrypt.genSalt(10, (err, salt) => {
+      bcrypt.hash(newUser.password, salt,(err, hash)=>{
+        newUser.password = hash;
+   )};
+)};
+```
+
+Wij raden iedereen aan om het hashen van wachtwoorden toe te passen in komende projecten. Dit zorgt ervoor dat het werken met je applicatie een stuk veiliger is voor jullie gebruiker. 
