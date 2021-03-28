@@ -1,5 +1,5 @@
-**Als webdeveloper probeer je een zo goed mogelijke ervaring te creëren voor de gebruiker. Je moet alleen niet de mísbruiker van je site uit het oogverliezen, de hacker.
-De veiligheid van je site vind ik namelijk net zo belangrijk als de user experience. En wij webdevelopers vergeten dat nog wel eens. Daarom ben ik mij gaan focussen op het volgende topic: **
+**Als webdeveloper probeer je een zo goed mogelijke ervaring te creëren voor de gebruiker. Je moet alleen niet de mísbruiker van je site uit het oogverliezen, de hacker.**
+**De veiligheid van je site vind ik namelijk net zo belangrijk als de user experience. En wij webdevelopers vergeten dat nog wel eens. Daarom ben ik mij gaan focussen op het volgende topic:**
 
 _Helmet can help protect your app from some well-known web vulnerabilities by setting HTTP headers appropriately._
 
