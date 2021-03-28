@@ -19,15 +19,15 @@ app.use(helmet());
 
 Omdat ik mij natuurlijk goed verdiep in dit topic heb ik alle 12 verschillende settings onderzocht waar Helmet uit bestaat:
 
-1. ### Content-Security-Policy
+ ### 1. Content-Security-Policy
 Deze setting maakt het moeilijker om data injecties aanvallen te kunnen doen in je app. Met deze injecties zou de aanvaller door middel van scripts verschillende dingen kunnen omzeilen in je app.
 https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
 
-2. ### Expect-CT
+### 2.  Expect-CT
 Deze setting helpt bij het checken van web certificaten zoals SSL. Deze certificaten worden dus grondiger gecontroleerd.
 https://developer.mozilla.org/en-US/docs/Web/Security/Certificate_Transparency
 
-3. ### Referrer-Policy
+### 3. Referrer-Policy
 Deze setting zorgt ervoor dat de informatie van een request is afgeschermd. Zoals de gegevens van een vorige pagina. Of van een afbeelding die wordt opgehaald van een ander adres. 
 https://developer.mozilla.org/en-US/docs/Web/Security/Referer_header:_privacy_and_security_concerns
 
