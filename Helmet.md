@@ -76,8 +76,42 @@ https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-XSS-Protection
 
 
 ### Toepassing CMD-JOBS
-Voor CMD-JOBS heb ik de setting Content-Security-Policy aan moeten passen om op je profiel een foto te mogen updaten.
-Om dit wel veilig te houden heb ik ingesteld dat je alleen een foto-bestand kunt uploaden in het input veld
+Voor CMD-JOBS heb ik de setting Content-Security-Policy aan moeten passen om op je profiel een foto te mogen uploaden en deze te laten previewen.
+Om dit wel veilig te houden heb ik ingesteld dat je alleen een foto-bestand kunt uploaden in het input veld:
+
+**BackEnd code Helmet:**
+```js
+app.use(
+  helmet({
+    contentSecurityPolicy: {
+      directives: {
+        ...helmet.contentSecurityPolicy.getDefaultDirectives(),
+        "img-src": ["*", "blob:"],
+      },
+    },
+  })
+);
+```
+
+**FrontEnd code bestands validatie:**
+```js
+function setPreviewProfielFoto() {
+    const filePath = pFoto.value;
+    const allowedExtensions = /(\.jpg|\.jpeg|\.png|\.gif)$/i;
+    
+    if (!allowedExtensions.exec(filePath)) {
+        alert('Je moet een foto bestand uploaden');
+        filePath = '';
+        return false;
+    } 
+    else 
+    {
+        profielFoto.src=URL.createObjectURL(event.target.files[0]);
+    }
+};
+
+pFoto.addEventListener('change', setPreviewProfielFoto);
+```
 
 
 ***
