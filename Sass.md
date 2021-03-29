@@ -132,4 +132,4 @@ main.registreren {
 * [Sass mappen structuur](https://itnext.io/structuring-your-sass-projects-c8d41fa55ed4)
 * [Sass mappen structuur](https://www.webdesignerdepot.com/2020/12/2-smartest-ways-to-structure-sass/)
 * [Sass mappen structuur](https://vanseodesign.com/css/sass-directory-structures/)
-* [Extends](https://www.byyoursite.nl/belang-sass-webdesign/#:~:text=Sass%20(Syntactically%20Awesome%20StyleSheets)%20is,compileren%20(samenvoegen)%20naar%20CSS.&text=Het%20helpt%20ook%20om%20dingen,je%20stylesheets%20sneller%20kan%20maken.)
+* [Sass componenten uitleg](https://www.byyoursite.nl/belang-sass-webdesign/#:~:text=Sass%20(Syntactically%20Awesome%20StyleSheets)%20is,compileren%20(samenvoegen)%20naar%20CSS.&text=Het%20helpt%20ook%20om%20dingen,je%20stylesheets%20sneller%20kan%20maken.)
