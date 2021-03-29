@@ -6,6 +6,8 @@ Jobstory
 
 Wanneer de gebruiker nog geen account heeft, kan de gebruiker een account aanmaken door op `Registreer hier` te klikken. Vervolgens kom je op de registreer pagina, waar 3 velden te zien zijn. In her eerste veld voer je je e-mail in, en in de overige velden moet je een wachtwoord invoeren. Het tweede veld is bedoeld om het wachtwoord te bevestigen, hiermee gaan we tegen dat de gebruiker misschien perongeluk zijn/haar wachtwoord verkeerd heeft ingevoerd. Wanneer de gebruiker alle velden heeft ingevuld, klikt de gebruiker op `Registreren` om zich te registreren.
 
+![Registreren-pagina](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/registreren-pagina.png)
+
 ## Errors
 
 Omdat de velden required zijn, geeft de browser zelf errors, maar wij hebben ook gewerkt aan errorhandeling en hierbij aangepaste errors gemaakt.
@@ -24,6 +26,8 @@ Wanneer de gebruiker een te kort wachtwoord invoert, krijgt de gebruiker een err
 ### Wachtwoord komt niet overeen
 
 Wanneer de velden van de wachtwoorden niet overeenkomen krijgt de gebruiker een error.
+
+![Registreren-errors](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/registreren-errors.png)
 
 
 > Bijhorende topics: Hashing, errorhandeling
