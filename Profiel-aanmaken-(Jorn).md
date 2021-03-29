@@ -8,7 +8,7 @@ Wanneer de gebruiker zich heeft geregistreerd en is ingelogd in de applicatie, i
 
 _De ingevulde gegevens worden opgeslagen in de database, deze kunnen later op de profiel pagina aangepast worden. Zowel de database als het aanpassen wordt behandeld in de volgende artikel: ""_
 
-
+![Profiel aanmaken pagina](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/profiel-aanmaken-pagina.png)
 
 
 ## Errors
@@ -16,7 +16,7 @@ _De ingevulde gegevens worden opgeslagen in de database, deze kunnen later op de
 Wanneer de gebruiker op `opslaan` klikt, waarbij een veld is leeg gelaten wordt er een error weergegeven. De error is vrij duidelijk en kan je herken door de rode invoerveld. Wanneer de error in het eerste gedeelte van het formulier bevind, en de gebruiker in het tweede gedeelte van het formulier op de `opslaan` knop klikt, wordt de gebruiker automatisch naar het eerste gedeelte van het formulier geleid. 
 
 
-
+![Profiel aanmaken errors](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/profiel-aanmaken-errors.png)
 
 
 
