@@ -10,8 +10,8 @@
 📂 [Registreren](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Registreren-(Dylan))<br>
 🔑 [Inloggen](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Inloggen-(Dylan))<br>
 🧑‍🤝‍🧑 [Profiel aanmaken](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Profiel-aanmaken-(Jorn))<br>
-💜 [Opslaan]()<br>
-🔧 [Filteren]()<br>
+💜 [Opslaan](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Opslaan-(Ashley-&-Robbin))<br>
+🔧 [Filteren/profiel aanpassen](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Filteren-&-profiel-aanpassen-(Yunus Emre))<br>
 
 ## Code standaarden
 👨‍💻 [Code standaarden](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Code-standaarden)<br>
