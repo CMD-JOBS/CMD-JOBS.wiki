@@ -23,7 +23,7 @@
 
 ## Topics
 ⛑️ [Helmet](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Helmet)<br>
-🔐 [Hashing]()<br>
+🔐 [Hashing](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Password-Hashing)<br>
 🕳 [Error handeling](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Topic:-Error-handeling---Ashley-Keuning)<br>
 🚀 [Headless CMS (Strapi)](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Headless-CMS-(Strapi.io))<br>
 📝 [Sass onderzoek](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Sass)<br>
