@@ -1,6 +1,6 @@
 Jobstory
 
-> Wanneer ik de app gebruik, wil ik kunnen inloggen, zodat mijn gegevens wordt opgeslagen.
+> Wanneer ik een account heb, wil ik kunnen inloggen, zodat ik gebruik kan maken van de applicatie.
 
 ## Inloggen
 
