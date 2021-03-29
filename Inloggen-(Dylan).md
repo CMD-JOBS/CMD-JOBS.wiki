@@ -14,9 +14,9 @@ Omdat de velden required zijn, geeft de browser zelf errors, maar wij hebben ook
 
 Wanneer de gebruiker een email probeert in te vullen die niet bekend bij ons is, krijgt de gebruiker een error.
 
-Wanneer de gebruiker een verkeerd wachtwoord invoert, krijgt de gebruiker een error.
+### Verkeerd wachtwoord ingevoerd
 
-Wanneer de velden van de wachtwoorden niet overeenkomen krijgt de gebruiker een error.
+Wanneer de gebruiker een verkeerd wachtwoord invoert, krijgt de gebruiker een error.
 
 
 > Bijhorende topics: Hashing, errorhandeling
