@@ -31,6 +31,8 @@ Wanneer de velden van de wachtwoorden niet overeenkomen krijgt de gebruiker een 
 
 ### Email bestaat al, Wachtwoord voldoet niet aan de 6 karakter eisen & Wachtwoord komt niet overeen
 
+Wanneer de gebruiker niet voldoet aan alle eisen, dan worden alle errors weergegeven.
+
 ![Registreren-errors](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/registreren-errors3.png)
 
 
