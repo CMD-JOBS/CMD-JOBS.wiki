@@ -6,7 +6,6 @@ Jobstory
 
 Wanneer de gebruiker de app voor de eerste keer opent, krijgt de gebruiker een inlogscherm te zien. De gebruiker kan inloggen door zijn/haar email en wachtwoord in te voeren. Wanneer de gebruiker geen account heeft kan de gebruiker een account aanmaken dit kan door op `registreer hier` te klikken onder de inlog knop.
 
-![Inloggen](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Inloggen.png)
 ![Inloggen](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Inloggen2-02.png)
 
 ## Errors
