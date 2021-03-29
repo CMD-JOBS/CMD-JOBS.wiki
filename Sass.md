@@ -36,7 +36,7 @@ main.registreren form div {
 
 #### Sass
 
-```css
+```scss
 main.registreren {
   background-color: $hoofdkleur;
   width: 414px;
@@ -70,43 +70,56 @@ Mixins kunnen ook een variabele tot zich nemen, je kunt de code in de mixin dan 
 
 
 ### @extend
-Met @extend kun je lange regels overnemen van elementen en deze toepassen bij een ander element.
+Met @extend kun je lange regels overnemen van elementen en deze toepassen bij een ander element. Je definieert een class, deze haal je op met @extend, zie hieronder.
 
-
-## Mijn toepassing
-
+Definieren 
 ```scss
-.filter-overlay {
-  background-color: #f0f0f0;
-  position: absolute;
-  top: 0;
-  right: 0;
-  left: 0;
-  transform: translateY(100%);
-  animation-name: filter-overlay-openen;
-  transition: 1s;
-  transition-timing-function: ease-out;
+.inputvelden {
+    padding: 1em;
+    display: block;
+    border: none;
+    border-radius: 1em;
+    color: $tekstkleur;
+    background-color: $achtergrondkleur-input;
+    outline-color: $uitlijnkleur-input;
+    margin: 0.5em 0;
+}
 
-  padding: 1em 3em;
-  margin-top: 4em;
-  height: 100%;
-
-  h2 {
-    text-align: center;
-  }
-
-  p {
-    padding-bottom: 0.25em;
-    padding-top: 0.5em;
-  }
+.flex-center{
+    display: flex;
+    align-items: center;
 }
 ```
 
+Toepassen
 ```scss
-$tekst-kleur = black;
-$accent-kleuren = #0075FF;
+  textarea,
+  select {
+    @extend .inputvelden;
+    outline: initial;
+    width: initial;
+    pointer-events: unset;
+    -webkit-appearance: auto;
+    appearance: auto;
+  }
 
-h1 {
-   color: $tekst-kleur;
+main.registreren {
+  background-color: $hoofdkleur;
+  width: 414px;
+  height: 736px;
+  @extend .flex-center;
+  flex-direction: column;
+  justify-content: center;
+
+  form {
+    flex-direction: column;
+    justify-content: center;
+    @extend .flex-center;
+
+    div {
+      display: flex;
+      flex-direction: column;
+    }
+  }
 }
 ```
