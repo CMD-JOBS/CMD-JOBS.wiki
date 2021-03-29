@@ -22,12 +22,17 @@ Wanneer de gebruiker een email probeert in te vullen die al gekoppeld is aan een
 
 Wanneer de gebruiker een te kort wachtwoord invoert, krijgt de gebruiker een error.
 
+![Registreren-errors](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/registreren-errors2.png)
+
 
 ### Wachtwoord komt niet overeen
 
 Wanneer de velden van de wachtwoorden niet overeenkomen krijgt de gebruiker een error.
 
-![Registreren-errors](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/registreren-alle-errors.png)
+### Email bestaat al, Wachtwoord voldoet niet aan de 6 karakter eisen & Wachtwoord komt niet overeen
+
+![Registreren-errors](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/registreren-errors3.png)
+
 
 
 > Bijhorende topics: Hashing, errorhandeling
