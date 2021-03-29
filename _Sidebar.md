@@ -7,8 +7,8 @@
 🎨  [Design](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Design)<br>
 
 ## Features
-🔑 [Inloggen](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Inloggen-(Dylan))<br>
 📂 [Registreren](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Registreren-(Dylan))<br>
+🔑 [Inloggen](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Inloggen-(Dylan))<br>
 🧑‍🤝‍🧑 [Profiel aanmaken](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Profiel-aanmaken-(Jorn))<br>
 💜 [Opslaan]()<br>
 🔧 [Filteren]()<br>
