@@ -1,6 +1,6 @@
 Jobstory
 
-> Wanneer ik inlog in de app, wil ik mijn voorkeur en interesses aan- opgeven, zodat ik vacatures te zien krijg die aansluiten bij mijn wensen + het aanmaken van een profiel.
+> Wanneer ik de app open, wil ik kunnen registreren, zodat mijn gegevens worden opgeslagen en de app altijd kan gebruiken. 
 
 ## Registreren
 
