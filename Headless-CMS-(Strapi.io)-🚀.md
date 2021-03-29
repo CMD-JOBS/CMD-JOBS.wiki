@@ -36,7 +36,7 @@ Wanneer je deze correct hebt overgenomen verschijnen gelijk al de bestaande vaca
 
 Als je hier data invoert en deze opslaat worden deze automatisch verstuurd naar de desbetreffende collectie in MongoDB.
 
-Mission accomplished! 
+Mission accomplished! 🚀
 
 ## Bronnen
 Quick Start Guide. (n.d.). Strapi.Io. Retrieved March 26, 2021, from https://strapi.io/documentation/developer-docs/latest/getting-started/quick-start.html#_1-install-strapi-and-create-a-new-project
