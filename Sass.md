@@ -65,7 +65,7 @@ Je kunt met Sass verschillende styling documenten aanmaken en deze aan elkaar ko
 
 ### @mixins ()
 
-Geen enkele browser interpreteert CSS op dezelfde manier. Daarom maken browsers gebruik van zogenaamde vendor prefixes. Het gebruiken van deze vendor prefixes maakt CSS-code vaak langdradig en complex. Een van de voordelen van preprocessors (zoals Sass) is hun vermogen om complexe, langdradige code te vereenvoudigen. Dit is waar mixins van pas komen. In plaats van voor ieder element dat gebruik maakt van bijvoorbeeld border-radius (voor het rond maken van de rand rondom een element) alle vendor prefixes opnieuw uit te hoeven typen, kun je met Sass een Mixin maken waarin je deze vendor prefixes (-webkit-border-radius, -moz-border-radius, -ms-border-radius, border-radius) zet om vervolgens in elk element enkel de mixin aan te roepen met @include border-radius();
+Elke browser interpreteert CSS op zijn eigen manier. Daarom maken browsers gebruik van zogenaamde vendor prefixes. Het gebruiken van deze vendor prefixes maakt CSS-code vaak langdradig en complex. Sass is goed in het vereenvoudigen van langdradige code, in plaats van voor ieder element dat gebruik maakt van bijvoorbeeld border-radius, alle vendor prefixes opnieuw uit te hoeven typen, kun je met Sass een Mixin maken waarin je deze vendor prefixes (-webkit-border-radius, -moz-border-radius, -ms-border-radius, border-radius) om zet. Daarna hoef je alleen de @mixin te includen in het element, dat gaat op deze manier @include _mixinnaam_();
 
 
 ### @extend
