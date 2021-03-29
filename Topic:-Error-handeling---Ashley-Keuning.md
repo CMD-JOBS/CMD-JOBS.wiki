@@ -77,6 +77,8 @@ _**elke gebruiker heeft een sessie, wanneer de gebruiker zijn voorkeuren aangeef
 _**elke gebruiker heeft een sessie, wanneer de gebruiker een vacature heeft opgeslagen wordt deze opgeslagen op de opgeslagen vacatures pagina, maar wanneer de gebruiker niks heeft opgeslagen geeft het ook een error**_
 
 
+***
+
 
 Bronnen:
 4. Error Handling — A Modern Introduction to Programming with JavaScript and jQuery. (z.d.). www.openbookproject.net. Geraadpleegd op 27 maart 2021, van https://www.openbookproject.net/books/mi2pwjs/ch04.html 
