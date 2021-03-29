@@ -9,7 +9,7 @@
 ## Features
 🔑 [Inloggen](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Inloggen-(Dylan))<br>
 📂 [Registreren](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Registreren-(Dylan))<br>
-🧑‍🤝‍🧑 [Profiel aanmaken]()<br>
+🧑‍🤝‍🧑 [Profiel aanmaken](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Profiel-aanmaken-(Jorn))<br>
 💜 [Opslaan]()<br>
 🔧 [Filteren]()<br>
 
