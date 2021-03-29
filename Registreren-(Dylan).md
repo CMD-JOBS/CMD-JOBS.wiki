@@ -4,7 +4,7 @@ Jobstory
 
 ## Registreren
 
-Wanneer de gebruiker nog geen account heeft, kan de gebruiker een account aanmaken door op `Registreer hier` te klikken. Vervolgens kom je op de registreer pagina, waar 3 velden te zien zijn. In her eerste veld voer je je e-mail in, en in de overige velden moet je een wachtwoord invoeren. Het tweede veld is bedoeld om het wachtwoord te bevestigen, hiermee gaan we tegen dat de gebruiker misschien perongeluk zijn/haar wachtwoord verkeerd heeft ingevoerd. Wanneer de gebruiker alle velden heeft ingevuld, klikt de gebruiker op "Registreren" om zich te registreren.
+Wanneer de gebruiker nog geen account heeft, kan de gebruiker een account aanmaken door op `Registreer hier` te klikken. Vervolgens kom je op de registreer pagina, waar 3 velden te zien zijn. In her eerste veld voer je je e-mail in, en in de overige velden moet je een wachtwoord invoeren. Het tweede veld is bedoeld om het wachtwoord te bevestigen, hiermee gaan we tegen dat de gebruiker misschien perongeluk zijn/haar wachtwoord verkeerd heeft ingevoerd. Wanneer de gebruiker alle velden heeft ingevuld, klikt de gebruiker op `Registreren` om zich te registreren.
 
 ## Errors
 
