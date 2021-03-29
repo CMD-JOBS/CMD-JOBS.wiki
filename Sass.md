@@ -126,8 +126,8 @@ main.registreren {
 
 ### Bronnen
 
-[Kleine curcus Sass](https://www.youtube.com/watch?v=Zz6eOVaaelI&t=785s&ab_channel=DevEd)
-[Compilen Sass](https://www.youtube.com/watch?v=gI0_bAD4FEk&ab_channel=Walker%27sWeb)
-[Sass mappen structuur](https://itnext.io/structuring-your-sass-projects-c8d41fa55ed4)
-[Sass mappen structuur](https://www.webdesignerdepot.com/2020/12/2-smartest-ways-to-structure-sass/)
-[Sass mappen structuur](https://vanseodesign.com/css/sass-directory-structures/)
+* [Kleine curcus Sass](https://www.youtube.com/watch?v=Zz6eOVaaelI&t=785s&ab_channel=DevEd)
+* [Compilen Sass](https://www.youtube.com/watch?v=gI0_bAD4FEk&ab_channel=Walker%27sWeb)
+* [Sass mappen structuur](https://itnext.io/structuring-your-sass-projects-c8d41fa55ed4)
+* [Sass mappen structuur](https://www.webdesignerdepot.com/2020/12/2-smartest-ways-to-structure-sass/)
+* [Sass mappen structuur](https://vanseodesign.com/css/sass-directory-structures/)
