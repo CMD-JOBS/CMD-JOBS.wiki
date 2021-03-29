@@ -6,7 +6,8 @@ Jobstory
 
 Wanneer de gebruiker zich heeft geregistreerd (wat ook gelijk in de *database komt te staan), kan de gebruiker inloggen door zijn/haar email en wachtwoord in te voeren, en daarna op de knop `inloggen` te klikken. Wanneer de gebruiker geen account heeft kan de gebruiker een account aanmaken dit kan door op `registreer hier` te klikken onder de inlog knop.
 
-_Het wachtwoord wordt gehasht, meer informatie hierover kan je vinden bij de volgende topic: [https://github.com/CMD-JOBS/CMD-JOBS/wiki/Password-Hashing](Hashing)_
+_Het wachtwoord wordt gehasht, meer informatie hierover kan je vinden bij de volgende topic: 
+[https://github.com/CMD-JOBS/CMD-JOBS/wiki/Password-Hashing](Hashing)_
 
 ![Inloggen](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/inlog-scherm.png)
 
