@@ -37,3 +37,10 @@ Wanneer je deze correct hebt overgenomen verschijnen gelijk al de bestaande vaca
 Als je hier data invoert en deze opslaat worden deze automatisch verstuurd naar de desbetreffende collectie in MongoDB.
 
 Mission accomplished! 
+
+## Bronnen
+Quick Start Guide. (n.d.). Strapi.Io. Retrieved March 26, 2021, from https://strapi.io/documentation/developer-docs/latest/getting-started/quick-start.html#_1-install-strapi-and-create-a-new-project
+
+Setting up Strapi CMS with MongoDB Atlas. (2020, October 27). [Video]. YouTube. https://www.youtube.com/watch?v=fecd0C9dUp0&feature=youtu.be
+
+Welcome to the Strapi developer documentation! (n.d.). Strapi.Io. Retrieved March 25, 2021, from https://strapi.io/documentation/developer-docs/latest/getting-started/introduction.html
