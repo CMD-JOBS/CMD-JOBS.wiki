@@ -8,11 +8,7 @@ Werkzoekende kunnen filter op:
 - Functie
 - Dienstverband
 - Opleidingsniveau
-- Afstand (optie)
-- Werkomgeving (optie)
-- Kwaliteiten/competenties (optie)
 
-Wanneer een interessant bedrijf of werkzoekende is gevonden kan er meer informatie verkregen worden door op het kaartje te klikken. Deze wordt dan uitvergroot met meer informatie.
-Indien de vacature past bij de werkzoekende kan er gelijk contact opgenomen worden, omdat alle contactgegevens in de app staan.
+Indien de vacature past bij de werkzoekende kan er gelijk contact opgenomen worden, door op de "contact" te klikken.
 
 Er zijn wellicht veel apps of websites die verzorgen voor een connectie tussen een werkzoekende en een bedrijf, maar op deze manier hebben wij het nergens anders gezien. Wij willen het proces wat speelser en gemakkelijker maken, en naar onze mening kan dat door cards (design principe) te gebruiken waarop je moet filteren om resultaten te krijgen.
