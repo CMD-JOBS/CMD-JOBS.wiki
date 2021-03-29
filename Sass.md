@@ -7,6 +7,8 @@ Zoals ik al zei is Sass veel uitgebreider dan Css, hier op een rij wat je kan do
 ### Variables maken
 Door een dollar teken "$" te gebruiken kun je bijvoorbeeld een variabele aanmaken voor de tekstkleur. Deze variabele kan je dan steeds toepassen. Stel je zou in de toekomst de tekstkleur willen aanpassen, dan hoef je alleen maar de de kleur in de variabele aan te passen.
 
+![Sass Variabelen](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/sass-variabelen.png)
+
 ### Code nesten 
 Je kunt je code nesten, dit zorgt ervoor dat je niet de heletijd dezelfde code opnieuw hoeft te schrijven, en daarnaast vind ik het ook nog eens overzichtelijker. Je nest als het waren de verschillende (html)elementen in elkaar, in plaats van uit en door elkaar. Hieronder het verschil tussen CSS en Sass:
 
@@ -66,6 +68,8 @@ Je kunt met Sass verschillende styling documenten aanmaken en deze aan elkaar ko
 ### @mixins ()
 
 Elke browser interpreteert CSS op zijn eigen manier. Daarom maken browsers gebruik van zogenaamde vendor prefixes. Het gebruiken van deze vendor prefixes maakt CSS-code vaak langdradig en complex. Sass is goed in het vereenvoudigen van langdradige code, in plaats van voor ieder element dat gebruik maakt van bijvoorbeeld border-radius, alle vendor prefixes opnieuw uit te hoeven typen, kun je met Sass een Mixin maken waarin je deze vendor prefixes (-webkit-border-radius, -moz-border-radius, -ms-border-radius, border-radius) om zet. Daarna hoef je alleen de @mixin te includen in het element, dat gaat op deze manier @include _mixinnaam_();
+
+![Sass Mixins](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/sass-mixins.png)
 
 
 ### @extend
