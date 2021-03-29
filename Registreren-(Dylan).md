@@ -27,7 +27,7 @@ Wanneer de gebruiker een te kort wachtwoord invoert, krijgt de gebruiker een err
 
 Wanneer de velden van de wachtwoorden niet overeenkomen krijgt de gebruiker een error.
 
-![Registreren-errors](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/registreren-errors.png)
+![Registreren-errors](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/registreren-alle-errors.png)
 
 
 > Bijhorende topics: Hashing, errorhandeling
