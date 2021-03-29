@@ -6,6 +6,10 @@ Jobstory
 
 Wanneer de gebruiker zich heeft geregistreerd en is ingelogd in de applicatie, is de volgende stap om een profiel aan te maken. Dit doet de gebruiker door een formulier in te vullen, bestaande uit twee delen. In het eerste gedeelte upload de gebruiker een profielfoto en geeft de gebruiker zijn/haar `naam`, `achternaam`, `opleidingsniveau` en `biografie` op . Wanneer deze is ingevuld, klikt de gebruiker op de `volgende` knop. Hierna volgt het tweede deel van het formulier. In het tweede gedeelte geeft de gebruiker zijn/haar voorkeuren op omtrent vacatures. Dit doet de gebruiker door een `functie`, `dienstverband` en `bedrijfsgrootte` op te geven. Wanneer alles is ingevuld, klikt de gebruiker op `opslaan` om door te gaan naar de resultaten.
 
+_De ingevulde gegevens kunnen later op de profiel pagina aangepast worden, dit wordt behandeld in de volgende artikel: ""_
+
+
+
 
 
 > Bijhorende topics: errorhandeling
