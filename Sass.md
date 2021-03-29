@@ -61,7 +61,7 @@ main.registreren {
 ### Verschillende styling combineren
 Je kunt met Sass verschillende styling documenten aanmaken en deze aan elkaar koppelen door @import te gebruiken. Dit is erg handig als je bijvoorbeeld 1 heel lang document hebt met styling. Je kunt dan voor elk onderdeel van je website, bijvoorbeeld de header, de main content, footer etc. een aparte .scss document aanmaken en deze koppelen aan elkaar. Je kunt ook een aparte document aanmaken voor al je variabelen. Zoals je hieronder kunt zien zijn we erg geordend en overzichtelijk te werk gegaan, door alle componenten die bij elkaar horen in mapjes te doen.
 
-![Sass](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/sass-01.png)
+![Sass Mappenstructuur](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/sass-mappenstructuur.png)
 
 ### @mixins ()
 
@@ -124,6 +124,8 @@ main.registreren {
   }
 }
 ```
+
+![Sass Extends](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/sass-extends.png)
 
 ### Bronnen
 
