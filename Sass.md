@@ -64,13 +64,14 @@ Je kunt met Sass verschillende styling documenten aanmaken en deze aan elkaar ko
 ![Sass](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/sass-01.png)
 
 ### @mixins ()
-Mixins zijn een soort functies in Sass, een soort shortcut van (lange) regels code. Denk bijvoorbeeld aan het centreren van content met display flex. Hierbij komen meerdere regels code bij kijken, als `jusitify-content`, `align-items` etc. Je kan hiervan een mixin maken, deze mixin kan je toepassen op elke plek in je code door @include _"mixinNaam"_ te gebruiken in je code.
 
-Mixins kunnen ook een variabele tot zich nemen, je kunt de code in de mixin dan overrulen.
+Geen enkele browser interpreteert CSS op dezelfde manier. Daarom maken browsers gebruik van zogenaamde vendor prefixes. Het gebruiken van deze vendor prefixes maakt CSS-code vaak langdradig en complex. Een van de voordelen van preprocessors (zoals Sass) is hun vermogen om complexe, langdradige code te vereenvoudigen. Dit is waar mixins van pas komen. In plaats van voor ieder element dat gebruik maakt van bijvoorbeeld border-radius (voor het rond maken van de rand rondom een element) alle vendor prefixes opnieuw uit te hoeven typen, kun je met Sass een Mixin maken waarin je deze vendor prefixes (-webkit-border-radius, -moz-border-radius, -ms-border-radius, border-radius) zet om vervolgens in elk element enkel de mixin aan te roepen met @include border-radius();
 
 
 ### @extend
-Met @extend kun je lange regels overnemen van elementen en deze toepassen bij een ander element. Je definieert een class, deze haal je op met @extend, zie hieronder.
+Met @extend kun je lange regels overnemen van elementen en deze toepassen bij een ander element. Je definieert een class. Een soort shortcut van (lange) regels code. Denk bijvoorbeeld aan het centreren van content met display flex. Hierbij komen meerdere regels code bij kijken, als `jusitify-content`, `align-items` etc. Je kan hiervan een @extend maken, deze @extend kan je toepassen op elke plek in je code door @extend _".class"_ te gebruiken in je code.
+
+@extend kunnen ook een variabele tot zich nemen, je kunt de code in de @extend dan overrulen.
 
 Definieren 
 ```scss
