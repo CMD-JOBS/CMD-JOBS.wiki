@@ -16,7 +16,7 @@ Zoals aangegeven kun je je profielgegevens aanpassen door op het pennetje te kli
 
 De aangepaste gegevens worden hierna gelijk doorgevoerd in de database, waardoor de resultaten veranderen op basis van het profiel.
 
-![Profiel pagina aangepast](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/profiel-pagina-aangepast.png)
+![Profiel pagina aangepast](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-pagina-aangepast.png)
 
 
 ## Errors
