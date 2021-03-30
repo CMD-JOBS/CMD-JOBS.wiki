@@ -24,5 +24,5 @@ Wanneer de gebruiker een verkeerd wachtwoord invoert, krijgt de gebruiker een er
 
 ![Inloggen errors](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/inlog-errors.png)
 
-> Bijhorende topics: Helmet, Hashing, errorhandeling
+> Bijhorende topics: Sass, helmet, Hashing, errorhandeling
 
