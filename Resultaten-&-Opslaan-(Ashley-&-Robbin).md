@@ -1,3 +1,5 @@
+# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_resultatenOpslaan.svg" width="100%" alt="banner">
+
 Deze features zijn door Robbin en Ashley samen gedaan omdat deze functionaliteiten nauw met elkaar zijn verweven.
 
 De Job Story die deze features oplossen zijn:
