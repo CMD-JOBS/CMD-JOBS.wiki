@@ -2,6 +2,8 @@ Jobstory
 
 > Wanneer ik een toepasselijke vacature heb gevonden, wil ik deze opslaan, zodat ik deze later makkelijk kan terugvinden.
 
+> Wanneer ik de app gebruik, wil ik duidelijk zien wat de vacatures precies inhoudt, zodat ik weet of het echt iets voor mij.
+
 > Wanneer ik een vacatures heb gevonden, wil ik makkelijk in contact kunnen komen met de opdrachtgever, zodat ik mijn interesse en motivatie kan toelichten.
 
 ## Vacatures opslaan
