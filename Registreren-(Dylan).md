@@ -37,7 +37,7 @@ Wanneer de gebruiker niet voldoet aan alle eisen, dan worden alle errors weergeg
 
 
 
-> Bijhorende topics: Helmet, Hashing, errorhandeling
+> Bijhorende topics: Sass, helmet, hashing, errorhandeling
 
 
 
