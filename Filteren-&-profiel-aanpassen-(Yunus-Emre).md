@@ -35,11 +35,7 @@ bewerkKnop.addEventListener("click", textareaBewerken);
 
 ![Profiel pagina aanpassen](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-pagina-aanpassen.png)
 
-Wanneer de gebruiker op `gegevens aanpassen` heeft geklikt, refresht de pagina zich en wordt de aangepaste gegevens in het profiel weergegeven. De aangepaste gegevens worden direct doorgevoerd in de database. Wanneer de gebruiker navigeert naar de resultaten pagina, zal de gebruiker gelijk zien dat de resultaten zijn aangepast, op basis van het profiel. Hoe de resultaten/vacatures eruit zien, kan in dit artikel bekeken en gelezen worden: [Resultaten & Opslaan](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Resultaten-&-Opslaan-(Ashley-&-Robbin))
-
-_Zelfs wanneer de gebruiker uitlogt en weer inlogt worden de aangepaste gegevens behouden_
-
-![Profiel pagina aangepast](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-pagina-aangepast.png)
+```scss
 
 .bewerk-textarea {
   border: 1px solid $tekstkleur;
@@ -62,6 +58,13 @@ _Zelfs wanneer de gebruiker uitlogt en weer inlogt worden de aangepaste gegevens
   display: none;
   margin-top: 1.5em;
 }
+```
+
+Wanneer de gebruiker op `gegevens aanpassen` heeft geklikt, refresht de pagina zich en wordt de aangepaste gegevens in het profiel weergegeven. De aangepaste gegevens worden direct doorgevoerd in de database. Wanneer de gebruiker navigeert naar de resultaten pagina, zal de gebruiker gelijk zien dat de resultaten zijn aangepast, op basis van het profiel. Hoe de resultaten/vacatures eruit zien, kan in dit artikel bekeken en gelezen worden: [Resultaten & Opslaan](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Resultaten-&-Opslaan-(Ashley-&-Robbin))
+
+_Zelfs wanneer de gebruiker uitlogt en weer inlogt worden de aangepaste gegevens behouden_
+
+![Profiel pagina aangepast](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-pagina-aangepast.png)
 
 
 > Bijhorende topics: [Sass](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Sass)
