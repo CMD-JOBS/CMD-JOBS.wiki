@@ -1,3 +1,5 @@
+# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_codeStandaarden.svg" width="100%" alt="banner">
+
 Code standaarden zijn onderlingen regels die we met elkaar afspreken die we hanteren tijdens het coderen. Zo ziet de code die we als team schrijven hetzelfde eruit. Dit oogt professioneel en overzichtelijk.
 
 ## HTML 
