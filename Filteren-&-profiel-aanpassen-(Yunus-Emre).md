@@ -12,7 +12,7 @@ De resultaten, oftewel de vacatures in de applicatie worden op basis van de inte
 
 Zoals aangegeven kun je je profielgegevens aanpassen door op het pennetje te klikken naast je profielfoto. De pagina veranderd dan in een formulier waarin de opgegeven interesses aangepast kunnen worden. De aangepaste gegevens worden gelijk doorgevoerd in de database, waardoor de resultaten veranderen op basis van het profiel.
 
-![Profiel aanpassen](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-aanpassen.png)
+![Profiel aanpassen](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-pagina-aanpassen.png)
 
 Wanneer de gebruiker meer informatie wilt vergaren van het bedrijf of in contact wil komen, kan de gebruiker op de knop "contact" klikken, waarnaar de gebruiker door wordt verwezen naar de website/vacature van het bedrijf.
 
