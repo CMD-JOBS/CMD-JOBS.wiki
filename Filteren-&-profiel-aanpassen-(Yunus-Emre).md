@@ -19,4 +19,4 @@ De aangepaste gegevens worden hierna gelijk doorgevoerd in de database, waardoor
 ![Profiel pagina aangepast](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-pagina-aangepast.png)
 
 
-> Bijhorende topics: errorhandeling
+> Bijhorende topics: geen
