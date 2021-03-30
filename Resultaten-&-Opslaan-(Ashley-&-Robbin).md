@@ -64,3 +64,7 @@ app.post('/resultaten', async (req, res) => {
 Array in de user collectie (Mongo):
 
 ![database](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/databaseuserarray.JPG)
+
+
+## Error Handling
+In deze features is door Ashley ook error handeling toegepast. Zie topic voor meer info: [Error Handeling](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Topic:-Error-handeling---Ashley-Keuning)
