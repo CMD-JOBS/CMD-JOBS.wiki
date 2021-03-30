@@ -20,4 +20,4 @@ Wanneer de gebruiker op `opslaan` klikt, waarbij een veld is leeg gelaten wordt 
 
 
 
-> Bijhorende topics: Sass, errorhandeling
+> Bijhorende topics: Sass, helmet, errorhandeling
