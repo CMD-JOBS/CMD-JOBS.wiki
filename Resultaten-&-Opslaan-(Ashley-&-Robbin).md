@@ -24,7 +24,13 @@ Flow:
 ![resultatenpagina](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/resultatenpagina.png)
 Zoals je ziet kan de gebruiker door de verschillende vacatures heen scrollen. Wanneer de gebruiker een vacature heeft gevonden die past bij zijn/haar vereisten kan er op de contact button geklikt worden. Via deze button wordt je doorverwezen naar de website van het bedrijf.
 
+
+***
+
+
 ## Opslaan
+Naast het tonen van vacatures kunnen ze ook worden opgeslagen. Deze vacatures worden in de database toegevoegd aan de desbetreffende user die deze actie heeft genomen. De vacature wordt opgeslagen in een array zodat deze opnieuw kan worden binnengehaald bij het inloggen.
+
 ```
 // Vacatures opslaan
 app.post('/resultaten', async (req, res) => {
@@ -55,3 +61,6 @@ app.post('/resultaten', async (req, res) => {
 
 ![opslaan van vacatures](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/vacatures-opslaan.png)
 
+Array in de user collectie (Mongo):
+
+![database](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/databaseuserarray.JPG)
