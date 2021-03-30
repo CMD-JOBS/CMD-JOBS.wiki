@@ -10,7 +10,7 @@
 
 1. Wanneer ik een vacatures heb gevonden, wil ik makkelijk in contact kunnen komen met de opdrachtgever, zodat ik mijn interesse en motivatie kan toelichten.
 
-1. Wanneer ik inlog in de app, wil ik mijn voorkeur en interesses aan- opgeven, zodat ik vacatures te zien krijg die aansluiten bij mijn wensen
+1. Wanneer ik inlog in de app, wil ik mijn voorkeur en interesses aan- opgeven, zodat ik vacatures te zien krijg die aansluiten bij mijn wensen (door een persoonlijk profiel aan te maken).
 
 1. Wanneer ik een toepasselijke vacature heb gevonden, wil ik deze opslaan, zodat ik deze later makkelijk kan terugvinden.
 
