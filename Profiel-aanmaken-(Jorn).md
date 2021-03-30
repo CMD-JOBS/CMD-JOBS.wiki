@@ -1,3 +1,5 @@
+# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_profielAanmaken.svg" width="100%" alt="banner">
+
 Jobstory
 
 > Wanneer ik ben ingelogd, wil ik mijn voorkeur en interesses aan- opgeven, zodat ik vacatures te zien krijg die aansluiten bij mijn wensen, (door een persoonlijk profiel aan te maken).
