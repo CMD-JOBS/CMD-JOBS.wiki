@@ -12,7 +12,7 @@ De Job Story die deze features oplossen zijn:
 ## Resultaten
 Op basis van het profiel worden er met behulp van deze feature verschillende resultaten getoond die passen bij de gebruiker.
 
-```
+```js
 await vacaturesCollection.find({})
     //  Filteren op profiel van ingelogde gebruiker
     .where('opleidingsNiveau').equals(req.session.user.opleidingsNiveau)
@@ -31,7 +31,7 @@ Zoals je ziet kan de gebruiker door de verschillende vacatures heen scrollen. Wa
 ## Opslaan
 Naast het tonen van vacatures kunnen ze ook worden opgeslagen. Deze vacatures worden in de database toegevoegd aan de desbetreffende user die deze actie heeft genomen. De vacature wordt opgeslagen in een array zodat deze opnieuw kan worden binnengehaald bij het inloggen.
 
-```
+```js
 // Vacatures opslaan
 app.post('/resultaten', async (req, res) => {
   const huidigeUserData = req.session.user;
