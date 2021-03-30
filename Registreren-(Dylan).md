@@ -38,7 +38,7 @@ Wanneer de gebruiker niet voldoet aan alle eisen, dan worden alle errors weergeg
 
 
 
-> Bijhorende topics: [Sass](https://github.com/CMD-JOBS/CMD-JOBS/wiki/sass), [helmet](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Helmet), [error handeling](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Topic:-Error-handeling---Ashley-Keuning)
+> Bijhorende topics: [Sass](https://github.com/CMD-JOBS/CMD-JOBS/wiki/sass), [helmet](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Helmet), [hashing](https://github.com/CMD-JOBS/CMD-JOBS/wiki/hashing) ,[error handeling](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Topic:-Error-handeling---Ashley-Keuning)
 
 
 
