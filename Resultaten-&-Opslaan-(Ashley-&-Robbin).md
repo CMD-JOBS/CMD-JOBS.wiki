@@ -74,3 +74,5 @@ Ook krijgt de gebruiker een error, als hij/zij naar de opgeslagen pagina gaat, w
 ![Resultaten errors](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Resultaten-errors.png)
 
 Zie topic voor meer info: [Error Handeling](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Topic:-Error-handeling---Ashley-Keuning)
+
+> Bijhorende topic: Error handeling, Sass
