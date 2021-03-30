@@ -18,6 +18,8 @@ Zoals aangegeven kun je je profielgegevens aanpassen door op het pennetje te kli
 
 Wanneer de gebruiker op `gegevens opslaan` heeft geklikt, refresht de pagina zich en wordt de aangepaste gegevens in het profiel weergegeven. De aangepaste gegevens worden direct doorgevoerd in de database. Wanneer de gebruiker navigeert naar de resultaten pagina, zal de gebruiker gelijk zien dat de resultaten zijn aangepast, op basis van het profiel.
 
+_Zelfs wanneer de gebruiker uitlogt en weer inlogt worden de aangepaste gegevens behouden_
+
 ![Profiel pagina aangepast](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-pagina-aangepast.png)
 
 
