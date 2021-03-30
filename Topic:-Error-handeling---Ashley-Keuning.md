@@ -20,7 +20,7 @@ dit is de feedback die de gebruiker moet toepassen om de juiste content of data 
 
 ### Error handling in CMD jobs 
 
-<img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/docs/ashley%20wiki%20docs/email%20bestaat%20nog%20niet.png" width="300" height="500">
+<img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/docs/ashley%20wiki%20docs/email%20bestaat%20nog%20niet.png" width="300" height="500"> <br>
 deze error krijg je wanneer je probeert in te loggen maar nog geen account hebt aangemaakt.
 
 <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/docs/ashley%20wiki%20docs/wachtwoord%20fout.png" width="300" height="500">
