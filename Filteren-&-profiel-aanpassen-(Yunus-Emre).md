@@ -1,9 +1,10 @@
 Jobstory
 
 > Wanneer ik de app gebruik, wil ik makkelijk kunnen filteren naar vacatures, zodat ik precies kan vinden waarnaar ik opzoek ben.
+
 > Wanneer ik mijn profiel heb aangemaak, wil ik deze later kunnen aanpassen wanneer dit moet, zodat mijn profiel altijd up-to-date is.
 
-## Vacatures opslaan
+## Filteren
 
 Wanneer de gebruiker is ingelogd en een profiel heeft aangemaakt, kan de gebruiker beginnen met het bekijken van het aanbod (de vacatures). De vacatures worden naast elkaar weergegeven, door verticaal te scrollen kunnen de gebruikers navigeren naar de vacatures. Deze vacatures zijn gebaseerd op de interesse (zoekopdracht) van de gebruiker. Deze `filter opties / interesses` zijn bij het aanmaken van het profiel aangegeven. Deze gegevens kunnen op de profielpagina aangepast worden, meer informatie hierover vind je in het volgende artikel: "".
 
