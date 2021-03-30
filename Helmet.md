@@ -1,3 +1,5 @@
+# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_helmet.svg" width="100%" alt="banner">
+
 **Als webdeveloper probeer je een zo goed mogelijke ervaring te creëren voor de gebruiker. Je moet alleen niet de mísbruiker van je site uit het oogverliezen, de hacker.**
 **De veiligheid van je site vind ik namelijk net zo belangrijk als de user experience. En wij webdevelopers vergeten dat nog wel eens. Daarom ben ik mij gaan focussen op het volgende topic:**
 
