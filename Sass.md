@@ -1,3 +1,5 @@
+# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_sass.svg" width="100%" alt="banner">
+
 Naar aanleiding van het team project heb ik onderzoek gedaan naar Syntactically awesome style sheets oftewel Sass. Sass is CSS, maar dan veel uitgebreider met veel meer functies die het leven gemakkelijker maken. Alleen een klein dingetje is, de browser kan geen Sass code lezen, alleen maar CSS. Dus je zou de Sass code eerst moeten omzetten naar CSS, hiervoor gebruiken we de module "node-sass". Node-sass is een module die kijkt naar je sass bestand en je css bestand, als er iets nieuws staat in het sass bestand dan zet hij deze sass om naar css.
 
 ## Mogelijkheden met Sass
