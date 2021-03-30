@@ -1,3 +1,4 @@
+# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_registreren.svg" width="100%" alt="banner">
 Jobstory
 
 > Wanneer ik de app open, wil ik kunnen registreren, zodat mijn gegevens worden opgeslagen en de app altijd kan gebruiken. 
