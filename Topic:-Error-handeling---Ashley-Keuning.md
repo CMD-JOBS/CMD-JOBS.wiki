@@ -1,10 +1,10 @@
-# error handling 
+# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_errorHandeling.svg" width="100%" alt="banner">
 
 ### Wat is een error handeling:
 
 Het schrijven van programma's die werken als alles verloopt zoals verwacht als bouwer, is een goed begin. Om ervoor te zorgen dat uw programma's zich correct gedragen in onverwachte omstandigheden, wordt het echt een uitdaging.
 
-er zijn aantal sitiuaties waar je als programma mee te maken kan krijgen, 2 dingen: programmeer fouten en fouten waar je als gebruiker mee te maken krijgt.
+er zijn aantal situaties waar je als programma mee te maken kan krijgen, 2 dingen: programmeer fouten en fouten waar je als gebruiker mee te maken krijgt.
 Als iemand vergeet een vereist argument aan een functie door te geven (zoals hieronder is laten zien), is dat een voorbeeld van het eerste soort probleem. Aan de andere kant, als een programma de gebruiker vraagt om een naam in te voeren en het krijgt een lege string terug, dan kan de programmeur dat niet voorkomen.
 
 Over het algemeen behandelt men programmeerfouten door ze op te sporen en op te lossen or door feedback te geven aan de gebruiker om het opnieuw beter te kunnen doen, en echte fouten door de code erop te laten controleren en een passende actie uit te voeren om ze te verhelpen (bijvoorbeeld door opnieuw om de naam te vragen).
@@ -32,7 +32,7 @@ deze error krijg je wanneer je probeert in te loggen maar je wachtwoord fout is.
 <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/docs/ashley%20wiki%20docs/registreren%20wachtwoorden%20niet%20overeen.png" width="300" height="500">
 
 
-``` bash
+```js
 if(password !== password2) {
   errors.push({ message:'Wachtwoorden komen niet overeen'});
 }
@@ -41,7 +41,7 @@ _**Wanneer je bevestigde wachtwoord niet overeen komt met de wachtwoord die je h
 
 <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/docs/ashley%20wiki%20docs/registreren%20wachtwoorden%20niet%20overeen%20en%20kort.png" width="300" height="500">
 
-``` bash 
+```js
  if(password.length < 6) {
     errors.push({message: 'Wachtwoord te kort'})
   }
@@ -52,7 +52,7 @@ _**Wanneer je bevestigde wachtwoord niet overeen komt met de wachtwoord die je h
 <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/docs/ashley%20wiki%20docs/error%20geen%20vacatures%20main.png" width="300" height="500">
 
 
-``` bash 
+```js
  if (vacatures.length === 0) {
           //  Als er geen vacatures zijn wordt er een error aangemaakt
           let errors = [];
@@ -65,7 +65,7 @@ _**elke gebruiker heeft een sessie, wanneer de gebruiker zijn voorkeuren aangeef
 
 <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/docs/ashley%20wiki%20docs/error%20geen%20vacatures.png" width="300" height="500">
 
-``` bash 
+```js 
   if (opgeslagenVacatures.length === 0) {
         //Als er geen opgeslagen vacatures zijn wordt er een error aangemaakt
         let errors = [];
