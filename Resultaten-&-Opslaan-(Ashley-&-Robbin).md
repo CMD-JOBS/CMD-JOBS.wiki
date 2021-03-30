@@ -77,4 +77,4 @@ Ook krijgt de gebruiker een error, als hij/zij naar de opgeslagen pagina gaat, w
 
 Zie topic voor meer info: [Error Handeling](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Topic:-Error-handeling---Ashley-Keuning)
 
-> Bijhorende topics: [Sass](https://github.com/CMD-JOBS/CMD-JOBS/wiki/sass), [helmet](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Helmet), [error handeling](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Topic:-Error-handeling---Ashley-Keuning)
+> Bijhorende topics: [Sass](https://github.com/CMD-JOBS/CMD-JOBS/wiki/sass), [error handeling](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Topic:-Error-handeling---Ashley-Keuning)
