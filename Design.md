@@ -1,3 +1,5 @@
+# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_design.svg" width="100%" alt="banner">
+
 ## Branding & Huisstijl
 Aangezien onze doelgroep afgeduurde of afstuderende CMD studenten zijn willen we een soortgelijke huisstijl aanhouden.
 ### Logo / icon:
