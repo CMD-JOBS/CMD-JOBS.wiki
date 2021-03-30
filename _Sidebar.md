@@ -29,3 +29,6 @@
 🕳 [Error handeling](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Topic:-Error-handeling---Ashley-Keuning)<br>
 🚀 [Headless CMS (Strapi)](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Headless-CMS-(Strapi.io))<br>
 📝 [Sass](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Sass)<br>
+
+## Bronnen
+📄[Bronnenlijst]()<br>
