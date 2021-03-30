@@ -67,4 +67,10 @@ Array in de user collectie (Mongo):
 
 
 ## Error Handling
-In deze features is door Ashley ook error handeling toegepast. Zie topic voor meer info: [Error Handeling](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Topic:-Error-handeling---Ashley-Keuning)
+vacature. Indien dit het geval is krijg je een error dat er helaas genoeg geen vacatures beschikbaar zijn, de gebruiker kan dan zijn/haar profiel aanpassen om resultaten te krijgen, of natuurlijk te wachten totdat er nieuwe vacatures in de applicatie worden toegevoegd.
+
+Ook krijgt de gebruiker een error, als hij/zij naar de opgeslagen pagina gaat, wanneer er geen opgeslagen vacatures zijn. De applicatie geeft dan aan, dat er helaas genoeg (nog) geen vacatures zijn die zijn opgeslagen. De gebruiker kan deze error verhelpen door een vacature op te slaan door op het hartje te klikken bij een vacature (rechtsboven in de card).
+
+![Resultaten errors](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Resultaten-errors.png)
+
+Zie topic voor meer info: [Error Handeling](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Topic:-Error-handeling---Ashley-Keuning)
