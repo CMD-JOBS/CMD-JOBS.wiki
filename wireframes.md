@@ -1,4 +1,4 @@
-# wireframes 
+# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_wireframes.svg" width="100%" alt="banner">
 
 Dit zijn de wireframes de we hebben gemaakt, zodat we vaste richtlijnen hebben bij het developen van de app.
 
