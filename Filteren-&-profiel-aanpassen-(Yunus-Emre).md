@@ -1,3 +1,5 @@
+![banner](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_filterenProfielaanpassen.svg)
+
 Jobstory
 
 > Wanneer ik de app gebruik, wil ik makkelijk kunnen filteren naar vacatures, zodat ik precies kan vinden waarnaar ik opzoek ben.
