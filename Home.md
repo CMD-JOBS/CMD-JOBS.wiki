@@ -1,4 +1,4 @@
-# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_wiki" width="100%" alt="banner-wiki">
+# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_wiki.svg" width="100%" alt="banner-wiki">
 
 👋
 
