@@ -1,6 +1,7 @@
 Jobstory
 
 > Wanneer ik een toepasselijke vacature heb gevonden, wil ik deze opslaan, zodat ik deze later makkelijk kan terugvinden.
+
 > Wanneer ik een vacatures heb gevonden, wil ik makkelijk in contact kunnen komen met de opdrachtgever, zodat ik mijn interesse en motivatie kan toelichten.
 
 ## Vacatures opslaan
