@@ -8,7 +8,7 @@ Jobstory
 
 De resultaten, oftewel de vacatures in de applicatie worden op basis van de interesses van de gebruiker weergegeven, die aan zijn gegeven bij het aanmaken van zijn/haar profiel. Deze interesses kunnen gemakkelijk aangepast worden op de profielpagina samen met de biografie. De gebruiker doet dit door op het pennetje naast de zijn/haar profielfoto te klikken. De pagina veranderd dan in een formulier waarin de opgegeven interesses aangepast kunnen worden. De aangepaste gegevens worden gelijk doorgevoerd in de database, waardoor de resultaten veranderen op basis van het profiel.
 
-![Resultaten pagina](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Resultaten.png)
+![Profiel pagina](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-pagina.png)
 
 Wanneer de gebruiker een geschikte vacature heeft gevonden, of deze later wilt bekijken kan de gebruiker deze opslaan door te klikken op het hartje in de cards. Door op het hartje te klikken wordt de vacature opgeslagen op de opgeslagen pagina, zodat de gebruiker deze altijd kan terugvinden (het hartje wordt dan ook gevuld). Deze opgeslagen vacatures worden netjes opgeslagen in de database (Nadere informatie hierover later in dit artikel). De vacatures kunnen ook verwijderd worden van de opgeslagen pagina, dit kan de gebruiker doen door op het hartje te klikken van de vacature die al is opgeslagen. Deze wordt dan ook verwijderd uit de database voor de gebruiker.
 
