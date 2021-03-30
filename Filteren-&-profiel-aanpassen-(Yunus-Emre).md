@@ -23,4 +23,4 @@ _Zelfs wanneer de gebruiker uitlogt en weer inlogt worden de aangepaste gegevens
 ![Profiel pagina aangepast](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-pagina-aangepast.png)
 
 
-> Bijhorende topics: Sass
+> Bijhorende topics: [Sass](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Sass)
