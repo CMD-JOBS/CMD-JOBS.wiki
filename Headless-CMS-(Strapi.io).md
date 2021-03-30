@@ -1,3 +1,5 @@
+# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_headlessCMS.svg" width="100%" alt="banner">
+
 ## About Strapi
 Voor het onderhoud van websites is het gunstig om gebruik te maken van een content management systeem (CMS). De naam zegt het al, met een CMS kun je content managen. Een bekende CMS is bijvoorbeeld WordPress maar ook bij het maken van een Node.js applicatie kan je een CMS gebruiken. Dit doe je met behulp van een zogenaamde Headless CMS. Voor CMD-JOBS ben ik gaan expirementeren met de Headless CMS Strapi.io.
 
