@@ -16,7 +16,7 @@ Zoals aangegeven kun je je profielgegevens aanpassen door op het pennetje te kli
 
 ![Profiel pagina aanpassen](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-pagina-aanpassen.png)
 
-Wanneer de gebruiker op `gegevens opslaan` heeft geklikt, refresht de pagina zich en wordt de aangepaste gegevens in het profiel weergegeven. De aangepaste gegevens worden direct doorgevoerd in de database. Wanneer de gebruiker navigeert naar de resultaten pagina, zal de gebruiker gelijk zien dat de resultaten zijn aangepast, op basis van het profiel.
+Wanneer de gebruiker op `gegevens opslaan` heeft geklikt, refresht de pagina zich en wordt de aangepaste gegevens in het profiel weergegeven. De aangepaste gegevens worden direct doorgevoerd in de database. Wanneer de gebruiker navigeert naar de resultaten pagina, zal de gebruiker gelijk zien dat de resultaten zijn aangepast, op basis van het profiel. Hoe de resultaten/vacatures eruit zien, kan in dit artikel bekeken en gelezen worden: [Resultaten & Opslaan](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Resultaten-&-Opslaan-(Ashley-&-Robbin))
 
 _Zelfs wanneer de gebruiker uitlogt en weer inlogt worden de aangepaste gegevens behouden_
 
