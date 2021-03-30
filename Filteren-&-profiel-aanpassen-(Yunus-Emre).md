@@ -6,7 +6,7 @@ Jobstory
 
 ## Filteren
 
-De resultaten, oftewel de vacatures in de applicatie worden op basis van de interesses van de gebruiker weergegeven, die aan zijn gegeven bij het aanmaken van zijn/haar profiel. Deze interesses kunnen gemakkelijk aangepast worden op de profielpagina samen met de biografie. De gebruiker doet dit door op het pennetje naast de zijn/haar profielfoto te klikken. De eerder 
+De resultaten, oftewel de vacatures in de applicatie worden op basis van de interesses van de gebruiker weergegeven, die aan zijn gegeven bij het aanmaken van zijn/haar profiel. Deze interesses kunnen gemakkelijk aangepast worden op de profielpagina samen met de biografie. De gebruiker doet dit door op het pennetje naast de zijn/haar profielfoto te klikken. De pagina veranderd dan in een formulier waarin de opgegeven interesses aangepast kunnen worden. De aangepaste gegevens worden gelijk doorgevoerd in de database, waardoor de resultaten veranderen op basis van het profiel.
 
 ![Resultaten pagina](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Resultaten.png)
 
