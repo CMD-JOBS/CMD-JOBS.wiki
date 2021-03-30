@@ -1,3 +1,5 @@
+# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_hashing.svg" width="100%" alt="banner">
+
 ## Wat is password-hashing
 Vandaag de dag is er op iedere website wel een inlog-systeem te vinden. Hier kan de gebruiker een account aanmaken om later weer mee in te loggen. Vaak kiest de gebruiker een gebruikersnaam en wachtwoord. Deze worden vervolgens in een database opgeslagen. Maar wat als er iets mis gaat met deze database, en alle informatie vrij komt?
 
