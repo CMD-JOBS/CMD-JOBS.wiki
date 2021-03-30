@@ -27,3 +27,8 @@ Learn Sass In 20 Minutes | Sass Crash Course. (2019, 13 maart). [Video]. YouTube
 Moss, B. (2020, 11 december). 2 Smartest Ways to Structure Sass. Webdesigner Depot. https://www.webdesignerdepot.com/2020/12/2-smartest-ways-to-structure-sass/
 
 Robards, T. (2021, 25 februari). Structuring your Sass Projects - ITNEXT. Medium. https://itnext.io/structuring-your-sass-projects-c8d41fa55ed4
+
+# Feature
+### Inloggen en registreren
+
+Node.js With Passport Authentication | Full Project. (2018, 29 december). [Video]. YouTube. https://www.youtube.com/watch?v=6FOq4cUdH8k&t=2322s
