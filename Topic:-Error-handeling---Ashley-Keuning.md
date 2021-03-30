@@ -37,7 +37,7 @@ if(password !== password2) {
   errors.push({ message:'Wachtwoorden komen niet overeen'});
 }
 ```
-_**Wanneer je bevestigde wachtwoord niet overeen komt met de wachtwoord die je hebt in gevuld geeft het een error, zoals hier boven te zien is **_
+_**Wanneer je bevestigde wachtwoord niet overeen komt met de wachtwoord die je hebt in gevuld geeft het een error, zoals hier boven te zien is**_
 
 <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/docs/ashley%20wiki%20docs/registreren%20wachtwoorden%20niet%20overeen%20en%20kort.png" width="300" height="500">
 
