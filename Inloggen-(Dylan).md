@@ -1,3 +1,5 @@
+# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_inloggen.svg" width="100%" alt="banner">
+
 Jobstory
 
 > Wanneer ik een account heb, wil ik kunnen inloggen, zodat ik gebruik kan maken van de applicatie.
