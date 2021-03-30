@@ -8,15 +8,15 @@ Jobstory
 
 ## Filteren
 
-De resultaten, oftewel de vacatures in de applicatie worden op basis van de interesses van de gebruiker weergegeven, die aan zijn gegeven bij het aanmaken van zijn/haar profiel. Deze interesses kunnen gemakkelijk aangepast worden op de profielpagina samen met de biografie. De gebruiker doet dit door op het pennetje naast de zijn/haar profielfoto te klikken.
+De resultaten, oftewel de vacatures in de applicatie worden op basis van de interesses van de gebruiker weergegeven, die aan zijn gegeven bij het aanmaken van zijn/haar profiel. Deze interesses kunnen gemakkelijk aangepast worden op de profielpagina samen met de biografie. Dit doet de gebruiker door op het pennetje naast zijn/haar profielfoto te klikken.
 
 ![Profiel pagina](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-pagina.png)
 
-Zoals aangegeven kun je je profielgegevens aanpassen door op het pennetje te klikken naast je profielfoto. De pagina veranderd dan in een formulier waarin de opgegeven interesses aangepast kunnen worden. Wanneer de gebruiker zijn/haar nieuwe gegevens heeft opgegeven, kan de gebruiker klikken op `gegevens aanpassen`.
+Zoals aangegeven kun je je profielgegevens aanpassen door op het pennetje te klikken naast de profielfoto. Door op het pennetje te klikken wordt het formulier op de pagina actief gemaakt. Met Sass is de pagina zo gestijfd dat de pagina niet op een formulier lijkt, maar zodra er op het pennetje wordt geklikt wordt er een nieuwe class toegevoegd aan het formulier, waardoor het formulier actief wordt gesteld. De gebruiker kan dan zijn/haar gegevens aanpassen door nieuwe keuzes te maken uit de select-boxen. Wanneer de gebruiker zijn/haar nieuwe gegevens heeft opgegeven, kan de gebruiker klikken op `gegevens aanpassen`.
 
 ![Profiel pagina aanpassen](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-pagina-aanpassen.png)
 
-De aangepaste gegevens worden hierna gelijk doorgevoerd in de database, waardoor de resultaten veranderen op basis van het profiel.
+Wanneer de gebruiker op `gegevens opslaan` heeft geklikt, refresh de pagina zich en wordt de aangepaste gegevens in het profiel weergegeven. De aangepaste gegevens worden direct nadat de gebruiker op hierna gelijk doorgevoerd in de database, waardoor de resultaten veranderen op basis van het profiel.
 
 ![Profiel pagina aangepast](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-pagina-aangepast.png)
 
