@@ -20,6 +20,8 @@ bcrypt.hash(newUser.password,10, (err, hash)=>{
         newUser.password = hash;
 ```
 
+![Hashed password in de database](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Hashedpassword.png)
+
 _If two users have the same password, they'll have the same password hashes._*
 
 Dat is een probleem, want dit maakt het voor hackers toch weer makkelijk om achter onze wachtwoorden te komen. 
