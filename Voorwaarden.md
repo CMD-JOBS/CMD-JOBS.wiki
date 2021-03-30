@@ -1,3 +1,5 @@
+# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_voorwaarden.svg" width="100%" alt="banner">
+
 ### Werkzoekende moeten:
 
 Gegevens, voorkeuren en interesses kunnen aangeven in de app
