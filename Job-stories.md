@@ -16,4 +16,4 @@
 
 1. Wanneer ik een toepasselijke vacature heb gevonden, wil ik deze opslaan, zodat ik deze later makkelijk kan terugvinden.
 
-1. Wanneer ik mijn profiel heb aangemaak, wil ik deze later kunnen aanpassen wanneer dit moet, zodat mijn profiel altijd up-to-date is.
+1. Wanneer ik mijn profiel heb aangemaakt, wil ik deze later kunnen aanpassen wanneer dit moet, zodat mijn profiel altijd up-to-date is.
