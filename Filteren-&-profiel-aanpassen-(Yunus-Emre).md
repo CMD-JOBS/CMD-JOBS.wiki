@@ -6,7 +6,7 @@ Jobstory
 
 ## Filteren
 
-Wanneer de gebruiker is ingelogd en een profiel heeft aangemaakt, kan de gebruiker beginnen met het bekijken van het aanbod (de vacatures). De vacatures worden naast elkaar weergegeven, door verticaal te scrollen kunnen de gebruikers navigeren naar de vacatures. Deze vacatures zijn gebaseerd op de interesse (zoekopdracht) van de gebruiker. Deze `filter opties / interesses` zijn bij het aanmaken van het profiel aangegeven. Deze gegevens kunnen op de profielpagina aangepast worden, meer informatie hierover vind je in het volgende artikel: "".
+De resultaten, oftewel de vacatures in de applicatie worden op basis van de interesses van de gebruiker weergegeven, die aan zijn gegeven bij het aanmaken van zijn/haar profiel. Deze interesses kunnen gemakkelijk aangepast worden op de profielpagina en  
 
 ![Resultaten pagina](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Resultaten.png)
 
