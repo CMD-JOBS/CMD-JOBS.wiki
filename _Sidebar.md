@@ -16,10 +16,12 @@
 ## Code standaarden
 👨‍💻 [Code standaarden](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Code-standaarden)<br>
 
+<!--
 ## Technologie
 📂 [Database]()<br>
 📄 [Templating]()<br>
 📦 [NPM packages]()<br>
+-->
 
 ## Topics
 ⛑️ [Helmet](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Helmet)<br>
