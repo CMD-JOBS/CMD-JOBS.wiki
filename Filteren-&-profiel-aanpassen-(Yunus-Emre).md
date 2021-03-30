@@ -41,5 +41,27 @@ _Zelfs wanneer de gebruiker uitlogt en weer inlogt worden de aangepaste gegevens
 
 ![Profiel pagina aangepast](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-pagina-aangepast.png)
 
+.bewerk-textarea {
+  border: 1px solid $tekstkleur;
+  outline: unset;
+  pointer-events: unset;
+  padding: 0.25em;
+  border-radius: 0.25em;
+}
+
+.bewerk-select {
+  border: 1px solid $tekstkleur;
+  outline: unset;
+  pointer-events: unset;
+  border-radius: 0.25em;
+  -webkit-appearance: auto;
+  appearance: auto;
+}
+
+#bewerkt-verzend-knop {
+  display: none;
+  margin-top: 1.5em;
+}
+
 
 > Bijhorende topics: [Sass](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Sass)
