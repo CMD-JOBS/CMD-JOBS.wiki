@@ -4,7 +4,7 @@
 
 1. Wanneer ik een account heb, wil ik kunnen inloggen, zodat ik gebruik kan maken van de applicatie.
 
-1. Wanneer ik de app gebruik, wil ik duidelijk zien wat de vacatures  precies inhoudt, zodat ik weet of het echt iets voor mij.
+1. Wanneer ik de app gebruik, wil ik duidelijk zien wat de vacatures precies inhoudt, zodat ik weet of het echt iets voor mij.
 
 1. Wanneer ik de app gebruik, wil ik makkelijk kunnen filteren naar vacatures, zodat ik precies kan vinden waarnaar ik opzoek ben.
 
@@ -13,3 +13,5 @@
 1. Wanneer ik inlog in de app, wil ik mijn voorkeur en interesses aan- opgeven, zodat ik vacatures te zien krijg die aansluiten bij mijn wensen
 
 1. Wanneer ik een toepasselijke vacature heb gevonden, wil ik deze opslaan, zodat ik deze later makkelijk kan terugvinden.
+
+1. Wanneer ik mijn profiel heb aangemaak, wil ik deze later kunnen aanpassen wanneer dit moet, zodat mijn profiel altijd up-to-date is.
