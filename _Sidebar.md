@@ -31,4 +31,4 @@
 📝 [Sass](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Sass)<br>
 
 ## Bronnen
-📄[Bronnenlijst]()<br>
+📄[Bronnenlijst](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Bronnenlijst)<br>
