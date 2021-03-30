@@ -6,7 +6,7 @@ Dit is de Wiki van CMD-JOBS! Welkom!
 
 Hier lees je de documentatie van ons project Tech. In de sidebar hier rechts kun je navigeren naar elk onderdeel van deze documentatie. 
 
-Vragen? Of een goed idee? Stuur gerust een mail naar: cmd.jobs.team3@gmail.com of maak een [issue](hhttps://github.com/CMD-JOBS/CMD-JOBS/issues aan. 
+Vragen? Of een goed idee? Stuur gerust een mail naar: cmd.jobs.team3@gmail.com of maak een [issue](https://github.com/CMD-JOBS/CMD-JOBS/issues aan. 
 
 ---
 
