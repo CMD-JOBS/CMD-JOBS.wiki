@@ -14,6 +14,25 @@ De resultaten, oftewel de vacatures in de applicatie worden op basis van de inte
 
 Zoals aangegeven kun je je profielgegevens aanpassen door op het pennetje te klikken naast de profielfoto. Door op het pennetje te klikken wordt het formulier op de pagina actief gemaakt. Met Sass is de pagina zo gestijfd dat de pagina niet op een formulier lijkt, maar zodra er op het pennetje wordt geklikt wordt er een nieuwe class toegevoegd aan het formulier, waardoor het formulier actief wordt gesteld. De gebruiker kan dan zijn of haar gegevens aanpassen door nieuwe keuzes te maken uit de select-boxen. Wanneer de gebruiker zijn of haar nieuwe gegevens heeft opgegeven, kan de gebruiker klikken op `gegevens aanpassen`.
 
+```js
+var bewerkKnop = document.getElementById("bewerk-knop");
+
+function textareaBewerken() {
+    var textarea = document.querySelector("textarea");
+    textarea.classList.toggle("bewerk-textarea");
+
+    var selectBox, i;
+    selectBox = document.querySelectorAll("select");
+    for (i = 0; i < selectBox.length; i++) {
+        selectBox[i].classList.toggle("bewerk-select");
+    }
+  
+    var bewerktVerzendKnop = document.getElementById("bewerkt-verzend-knop");
+    bewerktVerzendKnop.classList.toggle("laat-bewerkt-verzend-knop-zien");
+}
+bewerkKnop.addEventListener("click", textareaBewerken); 
+```
+
 ![Profiel pagina aanpassen](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/Profiel-pagina-aanpassen.png)
 
 Wanneer de gebruiker op `gegevens aanpassen` heeft geklikt, refresht de pagina zich en wordt de aangepaste gegevens in het profiel weergegeven. De aangepaste gegevens worden direct doorgevoerd in de database. Wanneer de gebruiker navigeert naar de resultaten pagina, zal de gebruiker gelijk zien dat de resultaten zijn aangepast, op basis van het profiel. Hoe de resultaten/vacatures eruit zien, kan in dit artikel bekeken en gelezen worden: [Resultaten & Opslaan](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Resultaten-&-Opslaan-(Ashley-&-Robbin))
