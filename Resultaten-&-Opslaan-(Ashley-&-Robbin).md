@@ -67,7 +67,7 @@ Array in de user collectie (Mongo):
 
 
 ## Error Handling
-vacature. Indien dit het geval is krijg je een error dat er helaas genoeg geen vacatures beschikbaar zijn, de gebruiker kan dan zijn/haar profiel aanpassen om resultaten te krijgen, of natuurlijk te wachten totdat er nieuwe vacatures in de applicatie worden toegevoegd.
+Wanneer de applicatie geen geschikte vacature kan vinden, dus beter gezegd: de aangegeven opties in je profiel komen niet overeen met een beschikbare vacature. Indien dit het geval is krijg je een error dat er helaas genoeg geen vacatures beschikbaar zijn, de gebruiker kan dan zijn/haar profiel aanpassen om resultaten te krijgen, of natuurlijk te wachten totdat er nieuwe vacatures in de applicatie worden toegevoegd.
 
 Ook krijgt de gebruiker een error, als hij/zij naar de opgeslagen pagina gaat, wanneer er geen opgeslagen vacatures zijn. De applicatie geeft dan aan, dat er helaas genoeg (nog) geen vacatures zijn die zijn opgeslagen. De gebruiker kan deze error verhelpen door een vacature op te slaan door op het hartje te klikken bij een vacature (rechtsboven in de card).
 
