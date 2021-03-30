@@ -22,4 +22,4 @@ Wanneer de gebruiker op `opslaan` klikt, waarbij een veld is leeg gelaten wordt 
 
 
 
-> Bijhorende topics: Sass, helmet, errorhandeling
+> Bijhorende topics: [Sass](https://github.com/CMD-JOBS/CMD-JOBS/wiki/sass), [helmet](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Helmet), [hashing](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Password-Hashing) ,[error handeling](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Topic:-Error-handeling---Ashley-Keuning)
