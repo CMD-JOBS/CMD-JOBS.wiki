@@ -24,5 +24,34 @@ Flow:
 ![resultatenpagina](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/resultatenpagina.png)
 Zoals je ziet kan de gebruiker door de verschillende vacatures heen scrollen. Wanneer de gebruiker een vacature heeft gevonden die past bij zijn/haar vereisten kan er op de contact button geklikt worden. Via deze button wordt je doorverwezen naar de website van het bedrijf.
 
+## Opslaan
+```
+// Vacatures opslaan
+app.post('/resultaten', async (req, res) => {
+  const huidigeUserData = req.session.user;
+  const huidigeUserID = huidigeUserData._id;
+  
+  // Zoekt in mongo naar de ingelogde gebruiker
+  await userModel.findOneAndUpdate({_id: huidigeUserID}, {
+    // Voegt aangeklikte vacature toe aan de opgeslagen array van de user
+    $addToSet: { opgeslagen: req.body.vacatureID }
+    }, (error, data) => {
+        if (error) {
+          console.log(error);
+        };
+      }
+  );
 
+  //Vult session met de nieuwe user data
+  await userModel.findOne({ _id: huidigeUserID })
+      .then(user => {
+        req.session.user = user;
+      })
+      .catch(err => console.log(err));
+
+  res.redirect('/resultaten');
+});
+```
+
+![opslaan van vacatures](https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/vacatures-opslaan.png)
 
