@@ -75,4 +75,4 @@ Ook krijgt de gebruiker een error, als hij/zij naar de opgeslagen pagina gaat, w
 
 Zie topic voor meer info: [Error Handeling](https://github.com/CMD-JOBS/CMD-JOBS/wiki/Topic:-Error-handeling---Ashley-Keuning)
 
-> Bijhorende topic: Error handeling, Sass
+> Bijhorende topics: Sass, error handeling
