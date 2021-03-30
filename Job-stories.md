@@ -1,3 +1,5 @@
+# <img src="https://github.com/CMD-JOBS/CMD-JOBS/blob/main/images/banner_jobStories.svg" width="100%" alt="banner">
+
 1. Wanneer ik afstudeer als CMD'er, wil ik makkelijk kunnen zoeken op profileringen binnen de CMD branche, zodat ik werk vind dat bij mij past.
 
 1. Wanneer ik de app open, wil ik kunnen registreren, zodat mijn gegevens worden opgeslagen en de app altijd kan gebruiken. 
